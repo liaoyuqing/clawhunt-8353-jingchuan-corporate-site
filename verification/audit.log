@@ -1,11 +1,3 @@
-node.exe : npm warn Unknown env config "minimum-release-age". This will stop working in the next major version of npm. 
-See `npm help npmrc` for supported config options.
-所在位置 行:1 字符: 1
-+ & "E:\nodejs/node.exe" "E:\nodejs/node_modules/npm/bin/npm-cli.js" ru ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (npm warn Unknow...config options.:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
 
 > jingchuan-corporate-site@1.0.0 preaudit
 > node scripts/sync-inputs.mjs
@@ -21,6 +13,7 @@ AUDIT NOTES
   color-literals: scanned css=1 ts=32
   token-only-css: checked font-size/color/spacing/radius/weight/line-height declarations
   external-links: scanned 38 files, external=0
-  marker-scan: scanned=75 files
+  marker-scan: scanned=78 files
   required-files: 17
 AUDIT_OK
+npm warn Unknown env config "minimum-release-age". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.

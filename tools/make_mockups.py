@@ -108,7 +108,7 @@ def wrap(W, H, body, name, title):
     svg += '<title>%s</title>' % esc(title)
     svg += body
     svg += "</svg>\n"
-    (OUT / name).write_text(svg, encoding="utf-8")
+    (OUT / name).write_text(svg, encoding="utf-8", newline="\n")
     print("SVG", name, "bytes", len(svg.encode("utf-8")))
 
 

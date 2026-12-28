@@ -49,5 +49,5 @@ lines = [
 for name, version, lic, kind, optional in rows:
     lines.append("| %s | %s | %s | %s | %s |" % (name, version, lic, kind, "yes" if optional else ""))
 lines.append("")
-OUT.write_text("\n".join(lines), encoding="utf-8")
+OUT.write_text("\n".join(lines), encoding="utf-8", newline="\n")
 print("THIRD_PARTY_WRITTEN packages=%d licenses=%s" % (len(rows), dict(sorted(counts.items()))))

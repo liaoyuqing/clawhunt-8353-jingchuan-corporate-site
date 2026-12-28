@@ -27,7 +27,7 @@ def mark(x, y, s):
             "</g>")
 
 def write(name, svg):
-    (OUT / name).write_text(svg + "\n", encoding="utf-8")
+    (OUT / name).write_text(svg + "\n", encoding="utf-8", newline="\n")
     print("BRAND", name, len(svg.encode("utf-8")))
 
 write("logo-mark.svg",

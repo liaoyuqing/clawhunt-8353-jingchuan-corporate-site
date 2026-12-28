@@ -1,17 +1,7 @@
-node.exe : npm warn Unknown env config "minimum-release-age". This will stop working in the next major version of npm. 
-See `npm help npmrc` for supported config options.
-所在位置 行:1 字符: 1
-+ & "E:\nodejs/node.exe" "E:\nodejs/node_modules/npm/bin/npm-cli.js" ru ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (npm warn Unknow...config options.:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
 
 > jingchuan-corporate-site@1.0.0 e2e
 > npm run build && node scripts/e2e.mjs
 
-npm warn Unknown env config "minimum-release-age". This will stop working in the next major version of npm. See `npm he
-lp npmrc` for supported config options.
 
 > jingchuan-corporate-site@1.0.0 prebuild
 > node scripts/sync-inputs.mjs
@@ -29,7 +19,7 @@ computing gzip size...
 dist/index.html                   0.66 kB │ gzip:  0.53 kB
 dist/assets/index-DdhnwpFT.css   37.59 kB │ gzip:  5.90 kB
 dist/assets/index-D6Nhu7K5.js   240.20 kB │ gzip: 78.84 kB
-✓ built in 1.45s
+✓ built in 1.21s
 PASS V1.1 桌面 1440x900 九个页面无溢出与遮挡
 PASS V1.2 移动 390x844 九个页面、移动菜单开合与焦点归还
 PASS V2.1 字号只取 tokens（computed 抽查）
@@ -55,3 +45,5 @@ PASS Q4.2 空值/必填缺一/格式非法/空清单均被拦截
 PASS 离线运行：所有路由无控制台错误、无外部请求
 E2E_SUMMARY total=23 passed=23 failed=0 stateLines=72
 E2E_OK
+npm warn Unknown env config "minimum-release-age". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "minimum-release-age". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.

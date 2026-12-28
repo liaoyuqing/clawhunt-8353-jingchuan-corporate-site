@@ -87,8 +87,8 @@ def main():
     lines.append("4. 本仓库不含任何真实生产数据、有效凭证、个人隐私或无权对外交付的第三方内容；如发现疑点，以本节声明与授权文本为准并联系项目编写组修正。")
     lines.append("")
     (ROOT / "05_sources").mkdir(parents=True, exist_ok=True)
-    (ROOT / "05_sources" / "PROVENANCE.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    (ROOT / "05_sources" / "provenance.json").write_text(json.dumps({"generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "generator": "tools/build_provenance.py", "author": AUTHOR, "licenseOwner": "05_sources/LICENSE-OWNER.md", "licenseCode": "MIT", "entries": entries}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (ROOT / "05_sources" / "PROVENANCE.md").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+    (ROOT / "05_sources" / "provenance.json").write_text(json.dumps({"generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "generator": "tools/build_provenance.py", "author": AUTHOR, "licenseOwner": "05_sources/LICENSE-OWNER.md", "licenseCode": "MIT", "entries": entries}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     print("PROVENANCE_WRITTEN entries=%d" % len(entries))
     return 0
 

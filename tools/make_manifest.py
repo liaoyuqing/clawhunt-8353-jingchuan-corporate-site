@@ -80,7 +80,7 @@ def main():
         lines.append("%s  %d  %s" % (sha, size, rel))
     lines.append("```")
     lines.append("")
-    (ROOT / "MANIFEST.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (ROOT / "MANIFEST.md").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     print("MANIFEST_WRITTEN files=%d bytes=%d" % (len(files), sum(f[3] for f in files)))
     return 0
 

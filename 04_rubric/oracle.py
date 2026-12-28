@@ -467,7 +467,7 @@ def main(argv=None):
 
     expected_path = HERE / "expected_metrics.json"
     if args.write_expected:
-        expected_path.write_text(json.dumps(metrics, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        expected_path.write_text(json.dumps(metrics, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
 
     expected = load_json(expected_path)
     for section in ("meta", "catalog", "homepage", "productsDefault", "queries", "selection", "scenarios", "compare", "inquiry", "contrast", "rubric", "negativeChecks"):

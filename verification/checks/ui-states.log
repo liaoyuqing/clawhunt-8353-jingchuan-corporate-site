@@ -1,5 +1,5 @@
 # 霁川官网 UI 状态证据日志（机器生成，勿手改）
-generatedAt: 2026-12-28T10:07:40.138Z
+generatedAt: 2026-12-28T22:49:41.778Z
 runner: 03_reference_app/scripts/e2e.mjs (playwright-core, headless chromium)
 viewports: 1440x900, 390x844
 expected_source: 04_rubric/expected_metrics.json
@@ -69,7 +69,7 @@ AC=Q2.2 | step=reset | expected=共 18 款机型 | actual=共 18 款机型 | res
 AC=Q3.1 | step=compare numeric rows for JCR-070,JCP-090,JCB-220 | expected=21/21 cells equal expected_metrics.compare.table display | actual=ratedTorqueNm=720 N·m/1250 N·m/6200 N·m; ratio=20.0:1/25.0:1/35.0:1; outputSpeedRpm=75.0 r/min/120.0 r/min/42.9 r/min; ratedPowerKw=1.50 kW/3.00 kW/11.00 kW; efficiencyPct=97.0%/96.0%/92.0%; weightKg=62 kg/62 kg/360 kg; dimensionsMm=520 × 320 × 330 mm/380 × 280 × 280 mm/880 × 640 × 580 mm | result=PASS
 AC=Q3.2 | step=compare tolerance/precision/environment rows for JCR-070,JCP-090,JCB-220 | expected=21/21 cells equal expected_metrics.compare.table display | actual=dimensionsToleranceMm=±3 mm/±2 mm/±5 mm; backlashArcmin=≤12 arcmin/≤6 arcmin/≤25 arcmin; ipRating=IP55/IP65/IP65; tempRange=-15 ~ 60 °C/-10 ~ 60 °C/-10 ~ 70 °C; mountings=底脚 / 法兰/法兰 / 底脚/底脚 / 法兰; noiseDb=64 dB/62 dB/72 dB; leadTimeWeeks=3 周/4 周/6 周 | result=PASS
 AC=Q4.1 | step=message=9 chars submit | expected=err-message contains 至少 10 个字; counter 已输入 9 / 500 字; no success panel | actual=error shown; counter 已输入 9 / 500 字; success=0 | result=PASS
-AC=Q4.1 | step=message=10 chars submit | expected=success panel visible; summary includes 1234567890 and JC-8位日期-4位随机流水 | actual=success visible; 【霁川精密传动 · 询价单 JC-20261228-8936】 生成时间：2026-12-28 18:07 公司：霁川测试机械 联系人：王工 联系方式：wang@example.com 询价机型： 1. JCR-090 霁川 R 系列斜齿轮减速机 × 1 询价说明：1234567890 说明：本询价单由官网在本地生成，尚未发送；请发送至 sales@jingchuan.example，应用工程师将在 1 个工作日内回复。 ...; undefined | result=PASS
+AC=Q4.1 | step=message=10 chars submit | expected=success panel visible; summary includes 1234567890 and JC-8位日期-4位随机流水 | actual=success visible; 【霁川精密传动 · 询价单 JC-20261229-0508】 生成时间：2026-12-29 06:49 公司：霁川测试机械 联系人：王工 联系方式：wang@example.com 询价机型： 1. JCR-090 霁川 R 系列斜齿轮减速机 × 1 询价说明：1234567890 说明：本询价单由官网在本地生成，尚未发送；请发送至 sales@jingchuan.example，应用工程师将在 1 个工作日内回复。 ...; undefined | result=PASS
 AC=Q4.1 | step=message=500 chars submit | expected=success panel visible with full 500-char message | actual=counter 已输入 500 / 500 字; success visible; message length in summary=500 | result=PASS
 AC=Q4.1 | step=message=501 chars submit | expected=err-message contains 最多 500 个字; counter 已输入 501 / 500 字; no success panel | actual=error shown; counter 已输入 501 / 500 字; success=0 | result=PASS
 AC=Q4.2 | step=submit empty form (1 item in list) | expected=4 field errors visible; no success; focus=inq-company | actual=errors=company,name,contact,message; success=0; focus=inq-company | result=PASS
