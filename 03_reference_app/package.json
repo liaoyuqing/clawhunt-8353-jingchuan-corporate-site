@@ -1,0 +1,45 @@
+{
+  "name": "jingchuan-corporate-site",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "霁川精密传动（虚构品牌）企业官网参考成品：工况选型、机型对照、询价清单",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "npm run build && node scripts/e2e.mjs",
+    "shots": "npm run build && node scripts/capture.mjs",
+    "audit": "node scripts/audit.mjs",
+    "sync:inputs": "node scripts/sync-inputs.mjs",
+    "predev": "node scripts/sync-inputs.mjs",
+    "prebuild": "node scripts/sync-inputs.mjs",
+    "prepreview": "node scripts/sync-inputs.mjs",
+    "pretest": "node scripts/sync-inputs.mjs",
+    "pretypecheck": "node scripts/sync-inputs.mjs",
+    "preaudit": "node scripts/sync-inputs.mjs",
+    "oracle": "python ../04_rubric/oracle.py",
+    "package-check": "python ../tools/check_package.py"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright-core": "1.66.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}

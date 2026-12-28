@@ -1,0 +1,886 @@
+{
+  "meta": {
+    "dataset": "霁川精密传动合成产品目录",
+    "disclaimer": "本目录中的品牌、型号、参数、交期均为合成虚构数据，不对应任何真实产品或生产数据。",
+    "generator": "02_inputs/generate_catalog.py",
+    "modelCount": 18,
+    "mountingLabels": {
+      "flange": "法兰",
+      "foot": "底脚",
+      "shaft": "轴装"
+    },
+    "seed": 20261221,
+    "seriesCount": 5,
+    "synthetic": true,
+    "version": "1.0.0"
+  },
+  "models": [
+    {
+      "applications": [
+        "包装机械",
+        "轻型输送线",
+        "搅拌罐"
+      ],
+      "backlashArcmin": 12,
+      "catalogRef": "JC26-01-8D70",
+      "description": "R 系列最小机座，铝合金箱体与硬化磨齿斜齿轮组合，适合空间受限的包装段和轻型输送线，可底脚或法兰安装。",
+      "dimensionsMm": {
+        "height": 280,
+        "length": 420,
+        "width": 250
+      },
+      "dimensionsToleranceMm": 2,
+      "efficiencyPct": 96.5,
+      "foodGrade": false,
+      "id": "JCR-050",
+      "inputSpeedRpm": 1500,
+      "ipRating": "IP55",
+      "leadTimeWeeks": 3,
+      "manualLabel": "JCR-050 安装与维护手册 v2.1（合成标签）",
+      "mountings": [
+        "foot",
+        "flange"
+      ],
+      "name": "JCR-050 斜齿轮减速机",
+      "noiseDb": 62,
+      "outputSpeedRpm": 120.0,
+      "ratedPowerKw": 0.75,
+      "ratedTorqueNm": 320,
+      "ratio": 12.5,
+      "series": "JCR",
+      "seriesName": "霁川 R 系列斜齿轮减速机",
+      "tagline": "紧凑机身，适合包装与轻型输送线",
+      "tags": [
+        "输送",
+        "包装",
+        "轻载"
+      ],
+      "tempMaxC": 60,
+      "tempMinC": -15,
+      "weightKg": 38
+    },
+    {
+      "applications": [
+        "中型输送线",
+        "循环泵",
+        "搅拌罐"
+      ],
+      "backlashArcmin": 12,
+      "catalogRef": "JC26-02-7385",
+      "description": "R 系列主力机座，20:1 减速比在 1500 r/min 输入下输出 75 r/min，适配中型皮带输送与循环泵。",
+      "dimensionsMm": {
+        "height": 330,
+        "length": 520,
+        "width": 320
+      },
+      "dimensionsToleranceMm": 3,
+      "efficiencyPct": 97.0,
+      "foodGrade": false,
+      "id": "JCR-070",
+      "inputSpeedRpm": 1500,
+      "ipRating": "IP55",
+      "leadTimeWeeks": 3,
+      "manualLabel": "JCR-070 安装与维护手册 v2.0（合成标签）",
+      "mountings": [
+        "foot",
+        "flange"
+      ],
+      "name": "JCR-070 斜齿轮减速机",
+      "noiseDb": 64,
+      "outputSpeedRpm": 75.0,
+      "ratedPowerKw": 1.5,
+      "ratedTorqueNm": 720,
+      "ratio": 20.0,
+      "series": "JCR",
+      "seriesName": "霁川 R 系列斜齿轮减速机",
+      "tagline": "中型输送线与泵送工况的主力机座",
+      "tags": [
+        "输送",
+        "泵送",
+        "搅拌"
+      ],
+      "tempMaxC": 60,
+      "tempMinC": -15,
+      "weightKg": 62
+    },
+    {
+      "applications": [
+        "食品输送线",
+        "搅拌罐",
+        "灌装线"
+      ],
+      "backlashArcmin": 11,
+      "catalogRef": "JC26-03-0BAB",
+      "description": "面向食品与日化车间的冲洗环境，IP65 防护、食品级涂层与不锈钢紧固件，31.5:1 减速比兼顾扭矩与转速。",
+      "dimensionsMm": {
+        "height": 420,
+        "length": 640,
+        "width": 400
+      },
+      "dimensionsToleranceMm": 3,
+      "efficiencyPct": 97.2,
+      "foodGrade": true,
+      "id": "JCR-090",
+      "inputSpeedRpm": 1500,
+      "ipRating": "IP65",
+      "leadTimeWeeks": 4,
+      "manualLabel": "JCR-090 安装与维护手册 v2.2（合成标签）",
+      "mountings": [
+        "foot",
+        "flange"
+      ],
+      "name": "JCR-090 斜齿轮减速机",
+      "noiseDb": 66,
+      "outputSpeedRpm": 47.6,
+      "ratedPowerKw": 3.0,
+      "ratedTorqueNm": 1450,
+      "ratio": 31.5,
+      "series": "JCR",
+      "seriesName": "霁川 R 系列斜齿轮减速机",
+      "tagline": "IP65 防护的食品级冲洗型斜齿轮机座",
+      "tags": [
+        "输送",
+        "搅拌",
+        "食品",
+        "冲洗"
+      ],
+      "tempMaxC": 60,
+      "tempMinC": -15,
+      "weightKg": 105
+    },
+    {
+      "applications": [
+        "长距离皮带机",
+        "污水处理",
+        "刮泥机"
+      ],
+      "backlashArcmin": 12,
+      "catalogRef": "JC26-04-7DAD",
+      "description": "R 系列最大机座，40:1 减速比输出 2600 N·m，IP66 防护可应对户外潮湿，适用于长距离皮带机与污水处理刮泥机。",
+      "dimensionsMm": {
+        "height": 500,
+        "length": 780,
+        "width": 480
+      },
+      "dimensionsToleranceMm": 4,
+      "efficiencyPct": 97.4,
+      "foodGrade": false,
+      "id": "JCR-110",
+      "inputSpeedRpm": 1500,
+      "ipRating": "IP66",
+      "leadTimeWeeks": 5,
+      "manualLabel": "JCR-110 安装与维护手册 v1.8（合成标签）",
+      "mountings": [
+        "foot",
+        "flange"
+      ],
+      "name": "JCR-110 斜齿轮减速机",
+      "noiseDb": 68,
+      "outputSpeedRpm": 37.5,
+      "ratedPowerKw": 5.5,
+      "ratedTorqueNm": 2600,
+      "ratio": 40.0,
+      "series": "JCR",
+      "seriesName": "霁川 R 系列斜齿轮减速机",
+      "tagline": "大扭矩重载输送的低噪选择",
+      "tags": [
+        "重载",
+        "输送",
+        "户外",
+        "污水处理"
+      ],
+      "tempMaxC": 60,
+      "tempMinC": -15,
+      "weightKg": 168
+    },
+    {
+      "applications": [
+        "包装机械",
+        "灌装线",
+        "机械臂关节"
+      ],
+      "backlashArcmin": 5,
+      "catalogRef": "JC26-05-77CD",
+      "description": "P 系列最小机座，5 arcmin 背隙与 10:1 减速比，法兰安装，适合包装追标与机械臂关节的紧凑精密定位。",
+      "dimensionsMm": {
+        "height": 140,
+        "length": 180,
+        "width": 140
+      },
+      "dimensionsToleranceMm": 1,
+      "efficiencyPct": 95.0,
+      "foodGrade": true,
+      "id": "JCP-042",
+      "inputSpeedRpm": 3000,
+      "ipRating": "IP54",
+      "leadTimeWeeks": 3,
+      "manualLabel": "JCP-042 安装与维护手册 v2.0（合成标签）",
+      "mountings": [
+        "flange"
+      ],
+      "name": "JCP-042 行星齿轮减速机",
+      "noiseDb": 58,
+      "outputSpeedRpm": 300.0,
+      "ratedPowerKw": 0.75,
+      "ratedTorqueNm": 160,
+      "ratio": 10.0,
+      "series": "JCP",
+      "seriesName": "霁川 P 系列行星齿轮减速机",
+      "tagline": "低背隙精密定位，面向包装与机械臂关节",
+      "tags": [
+        "定位",
+        "包装",
+        "食品",
+        "精密"
+      ],
+      "tempMaxC": 60,
+      "tempMinC": -10,
+      "weightKg": 12
+    },
+    {
+      "applications": [
+        "灌装线",
+        "搅拌罐",
+        "包装机械"
+      ],
+      "backlashArcmin": 5,
+      "catalogRef": "JC26-06-6F93",
+      "description": "面向食品灌装与搅拌的冲洗型行星机座，IP65 防护与食品级润滑脂，16:1 减速比输出 187.5 r/min。",
+      "dimensionsMm": {
+        "height": 200,
+        "length": 260,
+        "width": 200
+      },
+      "dimensionsToleranceMm": 1,
+      "efficiencyPct": 95.5,
+      "foodGrade": true,
+      "id": "JCP-060",
+      "inputSpeedRpm": 3000,
+      "ipRating": "IP65",
+      "leadTimeWeeks": 4,
+      "manualLabel": "JCP-060 安装与维护手册 v1.9（合成标签）",
+      "mountings": [
+        "flange"
+      ],
+      "name": "JCP-060 行星齿轮减速机",
+      "noiseDb": 60,
+      "outputSpeedRpm": 187.5,
+      "ratedPowerKw": 1.5,
+      "ratedTorqueNm": 420,
+      "ratio": 16.0,
+      "series": "JCP",
+      "seriesName": "霁川 P 系列行星齿轮减速机",
+      "tagline": "食品灌装冲洗环境的精密行星机座",
+      "tags": [
+        "搅拌",
+        "包装",
+        "食品",
+        "冲洗"
+      ],
+      "tempMaxC": 60,
+      "tempMinC": -10,
+      "weightKg": 28
+    },
+    {
+      "applications": [
+        "搅拌罐",
+        "锂电材料搅拌",
+        "输送线"
+      ],
+      "backlashArcmin": 6,
+      "catalogRef": "JC26-07-4DE3",
+      "description": "P 系列中坚机座，25:1 减速比、1250 N·m 额定扭矩与 IP65 防护，可法兰或底脚安装，适合浆料搅拌与精密输送。",
+      "dimensionsMm": {
+        "height": 280,
+        "length": 380,
+        "width": 280
+      },
+      "dimensionsToleranceMm": 2,
+      "efficiencyPct": 96.0,
+      "foodGrade": true,
+      "id": "JCP-090",
+      "inputSpeedRpm": 3000,
+      "ipRating": "IP65",
+      "leadTimeWeeks": 4,
+      "manualLabel": "JCP-090 安装与维护手册 v2.1（合成标签）",
+      "mountings": [
+        "flange",
+        "foot"
+      ],
+      "name": "JCP-090 行星齿轮减速机",
+      "noiseDb": 62,
+      "outputSpeedRpm": 120.0,
+      "ratedPowerKw": 3.0,
+      "ratedTorqueNm": 1250,
+      "ratio": 25.0,
+      "series": "JCP",
+      "seriesName": "霁川 P 系列行星齿轮减速机",
+      "tagline": "锂电浆料搅拌与精密输送的均衡机型",
+      "tags": [
+        "搅拌",
+        "锂电",
+        "输送",
+        "食品"
+      ],
+      "tempMaxC": 60,
+      "tempMinC": -10,
+      "weightKg": 62
+    },
+    {
+      "applications": [
+        "锂电材料搅拌",
+        "重载输送",
+        "污水处理"
+      ],
+      "backlashArcmin": 7,
+      "catalogRef": "JC26-08-54B8",
+      "description": "P 系列最大机座，31.5:1 减速比输出 3100 N·m，IP66 防护适合户外与潮湿产线，覆盖锂电材料搅拌与重载输送。",
+      "dimensionsMm": {
+        "height": 380,
+        "length": 520,
+        "width": 380
+      },
+      "dimensionsToleranceMm": 2,
+      "efficiencyPct": 96.2,
+      "foodGrade": false,
+      "id": "JCP-120",
+      "inputSpeedRpm": 3000,
+      "ipRating": "IP66",
+      "leadTimeWeeks": 5,
+      "manualLabel": "JCP-120 安装与维护手册 v1.7（合成标签）",
+      "mountings": [
+        "flange",
+        "foot"
+      ],
+      "name": "JCP-120 行星齿轮减速机",
+      "noiseDb": 64,
+      "outputSpeedRpm": 95.2,
+      "ratedPowerKw": 7.5,
+      "ratedTorqueNm": 3100,
+      "ratio": 31.5,
+      "series": "JCP",
+      "seriesName": "霁川 P 系列行星齿轮减速机",
+      "tagline": "大扭矩行星机座，面向锂电搅拌与重载输送",
+      "tags": [
+        "重载",
+        "锂电",
+        "搅拌",
+        "户外"
+      ],
+      "tempMaxC": 60,
+      "tempMinC": -10,
+      "weightKg": 118
+    },
+    {
+      "applications": [
+        "提升机",
+        "包装机械",
+        "闸门启闭"
+      ],
+      "backlashArcmin": 15,
+      "catalogRef": "JC26-09-1AC9",
+      "description": "H 系列最小机座，15:1 减速比、240 N·m 扭矩，1400 r/min 输入下输出 93.3 r/min，适合轻型提升机与包装机构。",
+      "dimensionsMm": {
+        "height": 240,
+        "length": 300,
+        "width": 220
+      },
+      "dimensionsToleranceMm": 2,
+      "efficiencyPct": 82.0,
+      "foodGrade": false,
+      "id": "JCH-050",
+      "inputSpeedRpm": 1400,
+      "ipRating": "IP55",
+      "leadTimeWeeks": 3,
+      "manualLabel": "JCH-050 安装与维护手册 v2.0（合成标签）",
+      "mountings": [
+        "foot",
+        "flange",
+        "shaft"
+      ],
+      "name": "JCH-050 蜗轮蜗杆减速机",
+      "noiseDb": 60,
+      "outputSpeedRpm": 93.3,
+      "ratedPowerKw": 0.55,
+      "ratedTorqueNm": 240,
+      "ratio": 15.0,
+      "series": "JCH",
+      "seriesName": "霁川 H 系列蜗轮蜗杆减速机",
+      "tagline": "直角传动的紧凑提升方案",
+      "tags": [
+        "直角",
+        "提升",
+        "包装"
+      ],
+      "tempMaxC": 60,
+      "tempMinC": -10,
+      "weightKg": 26
+    },
+    {
+      "applications": [
+        "提升机",
+        "闸门启闭",
+        "污水处理"
+      ],
+      "backlashArcmin": 14,
+      "catalogRef": "JC26-10-6B83",
+      "description": "H 系列主力机座，IP65 防护与 680 N·m 扭矩，24:1 减速比输出 58.3 r/min，支持底脚、法兰与轴装三种安装。",
+      "dimensionsMm": {
+        "height": 340,
+        "length": 430,
+        "width": 300
+      },
+      "dimensionsToleranceMm": 3,
+      "efficiencyPct": 83.5,
+      "foodGrade": false,
+      "id": "JCH-075",
+      "inputSpeedRpm": 1400,
+      "ipRating": "IP65",
+      "leadTimeWeeks": 4,
+      "manualLabel": "JCH-075 安装与维护手册 v1.9（合成标签）",
+      "mountings": [
+        "foot",
+        "flange",
+        "shaft"
+      ],
+      "name": "JCH-075 蜗轮蜗杆减速机",
+      "noiseDb": 63,
+      "outputSpeedRpm": 58.3,
+      "ratedPowerKw": 1.5,
+      "ratedTorqueNm": 680,
+      "ratio": 24.0,
+      "series": "JCH",
+      "seriesName": "霁川 H 系列蜗轮蜗杆减速机",
+      "tagline": "污水处理与提升机的直角主力",
+      "tags": [
+        "直角",
+        "提升",
+        "污水处理",
+        "冲洗"
+      ],
+      "tempMaxC": 60,
+      "tempMinC": -10,
+      "weightKg": 58
+    },
+    {
+      "applications": [
+        "闸门启闭",
+        "重载提升",
+        "污水处理"
+      ],
+      "backlashArcmin": 13,
+      "catalogRef": "JC26-11-2A2C",
+      "description": "H 系列最大机座，1650 N·m 扭矩与 IP66 防护，35:1 减速比输出 40 r/min，适用于重载提升与闸门启闭。",
+      "dimensionsMm": {
+        "height": 460,
+        "length": 560,
+        "width": 400
+      },
+      "dimensionsToleranceMm": 3,
+      "efficiencyPct": 85.0,
+      "foodGrade": false,
+      "id": "JCH-100",
+      "inputSpeedRpm": 1400,
+      "ipRating": "IP66",
+      "leadTimeWeeks": 5,
+      "manualLabel": "JCH-100 安装与维护手册 v1.6（合成标签）",
+      "mountings": [
+        "foot",
+        "flange",
+        "shaft"
+      ],
+      "name": "JCH-100 蜗轮蜗杆减速机",
+      "noiseDb": 66,
+      "outputSpeedRpm": 40.0,
+      "ratedPowerKw": 3.0,
+      "ratedTorqueNm": 1650,
+      "ratio": 35.0,
+      "series": "JCH",
+      "seriesName": "霁川 H 系列蜗轮蜗杆减速机",
+      "tagline": "重载闸门与提升的 90° 直角方案",
+      "tags": [
+        "直角",
+        "重载",
+        "闸门",
+        "户外"
+      ],
+      "tempMaxC": 60,
+      "tempMinC": -10,
+      "weightKg": 112
+    },
+    {
+      "applications": [
+        "冶金辊道",
+        "重载输送",
+        "破碎机"
+      ],
+      "backlashArcmin": 25,
+      "catalogRef": "JC26-12-008B",
+      "description": "B 系列最小机座，摆线针轮啮合耐冲击，3500 N·m 额定扭矩，耐温上限 70°C，适合频繁启停的辊道与破碎机。",
+      "dimensionsMm": {
+        "height": 480,
+        "length": 720,
+        "width": 520
+      },
+      "dimensionsToleranceMm": 4,
+      "efficiencyPct": 91.0,
+      "foodGrade": false,
+      "id": "JCB-180",
+      "inputSpeedRpm": 1500,
+      "ipRating": "IP55",
+      "leadTimeWeeks": 5,
+      "manualLabel": "JCB-180 安装与维护手册 v2.0（合成标签）",
+      "mountings": [
+        "foot",
+        "flange"
+      ],
+      "name": "JCB-180 摆线针轮减速机",
+      "noiseDb": 70,
+      "outputSpeedRpm": 51.7,
+      "ratedPowerKw": 5.5,
+      "ratedTorqueNm": 3500,
+      "ratio": 29.0,
+      "series": "JCB",
+      "seriesName": "霁川 B 系列摆线针轮减速机",
+      "tagline": "冶金辊道与破碎工况的耐冲击机座",
+      "tags": [
+        "重载",
+        "冲击",
+        "冶金"
+      ],
+      "tempMaxC": 70,
+      "tempMinC": -10,
+      "weightKg": 210
+    },
+    {
+      "applications": [
+        "港口皮带机",
+        "冶金辊道",
+        "污水处理"
+      ],
+      "backlashArcmin": 25,
+      "catalogRef": "JC26-13-48F5",
+      "description": "B 系列中型机座，6200 N·m 扭矩、IP65 防护与 70°C 耐温上限，35:1 减速比输出 42.9 r/min，适合港口皮带与提升段。",
+      "dimensionsMm": {
+        "height": 580,
+        "length": 880,
+        "width": 640
+      },
+      "dimensionsToleranceMm": 5,
+      "efficiencyPct": 92.0,
+      "foodGrade": false,
+      "id": "JCB-220",
+      "inputSpeedRpm": 1500,
+      "ipRating": "IP65",
+      "leadTimeWeeks": 6,
+      "manualLabel": "JCB-220 安装与维护手册 v1.8（合成标签）",
+      "mountings": [
+        "foot",
+        "flange"
+      ],
+      "name": "JCB-220 摆线针轮减速机",
+      "noiseDb": 72,
+      "outputSpeedRpm": 42.9,
+      "ratedPowerKw": 11.0,
+      "ratedTorqueNm": 6200,
+      "ratio": 35.0,
+      "series": "JCB",
+      "seriesName": "霁川 B 系列摆线针轮减速机",
+      "tagline": "港口与污水提升段的中型摆线机座",
+      "tags": [
+        "重载",
+        "冲击",
+        "户外",
+        "输送"
+      ],
+      "tempMaxC": 70,
+      "tempMinC": -10,
+      "weightKg": 360
+    },
+    {
+      "applications": [
+        "矿山输送",
+        "冶金辊道",
+        "重载提升"
+      ],
+      "backlashArcmin": 25,
+      "catalogRef": "JC26-14-4909",
+      "description": "B 系列最大机座，10500 N·m 扭矩与 IP66 防护，43:1 减速比输出 34.9 r/min，适用于矿山输送与重载提升。",
+      "dimensionsMm": {
+        "height": 700,
+        "length": 1100,
+        "width": 800
+      },
+      "dimensionsToleranceMm": 5,
+      "efficiencyPct": 92.5,
+      "foodGrade": false,
+      "id": "JCB-260",
+      "inputSpeedRpm": 1500,
+      "ipRating": "IP66",
+      "leadTimeWeeks": 7,
+      "manualLabel": "JCB-260 安装与维护手册 v1.5（合成标签）",
+      "mountings": [
+        "foot",
+        "flange"
+      ],
+      "name": "JCB-260 摆线针轮减速机",
+      "noiseDb": 74,
+      "outputSpeedRpm": 34.9,
+      "ratedPowerKw": 22.5,
+      "ratedTorqueNm": 10500,
+      "ratio": 43.0,
+      "series": "JCB",
+      "seriesName": "霁川 B 系列摆线针轮减速机",
+      "tagline": "矿山与重载提升的大扭矩摆线平台",
+      "tags": [
+        "重载",
+        "冲击",
+        "矿山",
+        "户外"
+      ],
+      "tempMaxC": 70,
+      "tempMinC": -10,
+      "weightKg": 580
+    },
+    {
+      "applications": [
+        "港口皮带机",
+        "矿山输送",
+        "水泥输送"
+      ],
+      "backlashArcmin": 16,
+      "catalogRef": "JC26-15-688C",
+      "description": "D 系列入门机座，9800 N·m 扭矩、22 kW 功率与 IP65 防护，56:1 减速比输出 26.8 r/min，底脚安装。",
+      "dimensionsMm": {
+        "height": 820,
+        "length": 1080,
+        "width": 760
+      },
+      "dimensionsToleranceMm": 5,
+      "efficiencyPct": 96.8,
+      "foodGrade": false,
+      "id": "JCD-225",
+      "inputSpeedRpm": 1500,
+      "ipRating": "IP65",
+      "leadTimeWeeks": 6,
+      "manualLabel": "JCD-225 安装与维护手册 v2.0（合成标签）",
+      "mountings": [
+        "foot"
+      ],
+      "name": "JCD-225 工业齿轮箱",
+      "noiseDb": 72,
+      "outputSpeedRpm": 26.8,
+      "ratedPowerKw": 22.0,
+      "ratedTorqueNm": 9800,
+      "ratio": 56.0,
+      "series": "JCD",
+      "seriesName": "霁川 D 系列工业齿轮箱",
+      "tagline": "港口皮带机与水泥产线的大功率齿轮箱",
+      "tags": [
+        "重载",
+        "皮带机",
+        "户外"
+      ],
+      "tempMaxC": 70,
+      "tempMinC": -20,
+      "weightKg": 520
+    },
+    {
+      "applications": [
+        "港口皮带机",
+        "冶金辊道",
+        "矿山输送"
+      ],
+      "backlashArcmin": 16,
+      "catalogRef": "JC26-16-0E33",
+      "description": "D 系列主力机座，16800 N·m 扭矩、37 kW 功率与 IP66 防护，71:1 减速比输出 21.1 r/min，适合长距离皮带机。",
+      "dimensionsMm": {
+        "height": 980,
+        "length": 1320,
+        "width": 900
+      },
+      "dimensionsToleranceMm": 6,
+      "efficiencyPct": 97.0,
+      "foodGrade": false,
+      "id": "JCD-280",
+      "inputSpeedRpm": 1500,
+      "ipRating": "IP66",
+      "leadTimeWeeks": 7,
+      "manualLabel": "JCD-280 安装与维护手册 v1.9（合成标签）",
+      "mountings": [
+        "foot"
+      ],
+      "name": "JCD-280 工业齿轮箱",
+      "noiseDb": 74,
+      "outputSpeedRpm": 21.1,
+      "ratedPowerKw": 37.0,
+      "ratedTorqueNm": 16800,
+      "ratio": 71.0,
+      "series": "JCD",
+      "seriesName": "霁川 D 系列工业齿轮箱",
+      "tagline": "港口与冶金长距离输送的可靠主力",
+      "tags": [
+        "重载",
+        "皮带机",
+        "冶金"
+      ],
+      "tempMaxC": 70,
+      "tempMinC": -20,
+      "weightKg": 860
+    },
+    {
+      "applications": [
+        "矿山输送",
+        "港口皮带机",
+        "水泥输送"
+      ],
+      "backlashArcmin": 17,
+      "catalogRef": "JC26-17-EBF0",
+      "description": "D 系列高扭矩机座，26500 N·m 扭矩、55 kW 功率与 IP66 防护，90:1 减速比输出 16.7 r/min，面向矿山输送与装船机。",
+      "dimensionsMm": {
+        "height": 1120,
+        "length": 1520,
+        "width": 1040
+      },
+      "dimensionsToleranceMm": 6,
+      "efficiencyPct": 97.1,
+      "foodGrade": false,
+      "id": "JCD-340",
+      "inputSpeedRpm": 1500,
+      "ipRating": "IP66",
+      "leadTimeWeeks": 8,
+      "manualLabel": "JCD-340 安装与维护手册 v1.7（合成标签）",
+      "mountings": [
+        "foot"
+      ],
+      "name": "JCD-340 工业齿轮箱",
+      "noiseDb": 76,
+      "outputSpeedRpm": 16.7,
+      "ratedPowerKw": 55.0,
+      "ratedTorqueNm": 26500,
+      "ratio": 90.0,
+      "series": "JCD",
+      "seriesName": "霁川 D 系列工业齿轮箱",
+      "tagline": "矿山与港口装船的大速比齿轮箱",
+      "tags": [
+        "重载",
+        "皮带机",
+        "矿山",
+        "户外"
+      ],
+      "tempMaxC": 70,
+      "tempMinC": -20,
+      "weightKg": 1250
+    },
+    {
+      "applications": [
+        "矿山输送",
+        "水泥输送",
+        "港口装船"
+      ],
+      "backlashArcmin": 18,
+      "catalogRef": "JC26-18-9056",
+      "description": "D 系列旗舰机座，42000 N·m 扭矩、90 kW 功率与 IP66 防护，112:1 减速比输出 13.4 r/min，适用于水泥磨机与港口装船。",
+      "dimensionsMm": {
+        "height": 1300,
+        "length": 1820,
+        "width": 1200
+      },
+      "dimensionsToleranceMm": 8,
+      "efficiencyPct": 97.2,
+      "foodGrade": false,
+      "id": "JCD-400",
+      "inputSpeedRpm": 1500,
+      "ipRating": "IP66",
+      "leadTimeWeeks": 10,
+      "manualLabel": "JCD-400 安装与维护手册 v1.4（合成标签）",
+      "mountings": [
+        "foot"
+      ],
+      "name": "JCD-400 工业齿轮箱",
+      "noiseDb": 78,
+      "outputSpeedRpm": 13.4,
+      "ratedPowerKw": 90.0,
+      "ratedTorqueNm": 42000,
+      "ratio": 112.0,
+      "series": "JCD",
+      "seriesName": "霁川 D 系列工业齿轮箱",
+      "tagline": "水泥与矿山旗舰传动，42000 N·m 大扭矩",
+      "tags": [
+        "重载",
+        "矿山",
+        "水泥"
+      ],
+      "tempMaxC": 70,
+      "tempMinC": -20,
+      "weightKg": 1900
+    }
+  ],
+  "series": [
+    {
+      "code": "JCR",
+      "family": "斜齿轮减速机",
+      "highlights": [
+        "效率最高 97.4%",
+        "底脚/法兰双安装",
+        "IP55–IP66 防护"
+      ],
+      "name": "霁川 R 系列斜齿轮减速机",
+      "shortName": "R 系列斜齿轮",
+      "summary": "单级/多级硬齿面斜齿轮传动，效率 96.5%–97.4%，底脚与法兰两种安装，覆盖 0.75–5.5 kW 与 320–2600 N·m。",
+      "tagline": "高效、低噪的通用输送与搅拌动力核心"
+    },
+    {
+      "code": "JCP",
+      "family": "行星齿轮减速机",
+      "highlights": [
+        "背隙 ≤5 arcmin 起",
+        "3000 r/min 高速输入",
+        "IP54–IP66 防护"
+      ],
+      "name": "霁川 P 系列行星齿轮减速机",
+      "shortName": "P 系列行星",
+      "summary": "紧凑法兰安装的行星传动，背隙 ≤5–7 arcmin，覆盖 3000 r/min 输入、160–3100 N·m 与食品级冲洗机型。",
+      "tagline": "低背隙、高扭矩密度的精密定位与搅拌之选"
+    },
+    {
+      "code": "JCH",
+      "family": "蜗轮蜗杆减速机",
+      "highlights": [
+        "90° 直角输出",
+        "底脚/法兰/轴装",
+        "1400 r/min 输入"
+      ],
+      "name": "霁川 H 系列蜗轮蜗杆减速机",
+      "shortName": "H 系列蜗轮蜗杆",
+      "summary": "90° 直角传动，可轴装、法兰或底脚安装，适合提升机、闸门启闭等需要直角布局与自锁保持的工况。",
+      "tagline": "直角输出与自锁特性，适合提升与闸门启闭"
+    },
+    {
+      "code": "JCB",
+      "family": "摆线针轮减速机",
+      "highlights": [
+        "耐冲击重载",
+        "耐温上限 70°C",
+        "IP55–IP66 防护"
+      ],
+      "name": "霁川 B 系列摆线针轮减速机",
+      "shortName": "B 系列摆线针轮",
+      "summary": "摆线针轮啮合，耐冲击与频繁启停，全系耐温上限 70°C，覆盖 3500–10500 N·m，适用于冶金辊道、破碎与重载输送。",
+      "tagline": "耐冲击、重载启动的摆线传动平台"
+    },
+    {
+      "code": "JCD",
+      "family": "工业齿轮箱",
+      "highlights": [
+        "最大 42000 N·m",
+        "22–90 kW 大功率",
+        "IP65–IP66 户外防护"
+      ],
+      "name": "霁川 D 系列工业齿轮箱",
+      "shortName": "D 系列工业齿轮箱",
+      "summary": "大速比硬齿面工业齿轮箱，效率 96.8%–97.2%，覆盖 9800–42000 N·m 与 22–90 kW，底脚安装、IP65–IP66 防护。",
+      "tagline": "港口、矿山与水泥产线的大功率传动旗舰"
+    }
+  ]
+}

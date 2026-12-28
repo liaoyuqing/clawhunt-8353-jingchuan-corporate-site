@@ -1,0 +1,39 @@
+ORACLE CHECKS
+OK   generator.seed                   generate_catalog.py --seed 20261221 --check -> exit 0
+OK   catalog.models                   models=18
+OK   catalog.series                   series=5
+OK   catalog.seriesCounts             {'JCR': 4, 'JCP': 4, 'JCH': 3, 'JCB': 3, 'JCD': 4}
+OK   rubric.criteria                  criteria=24
+OK   rubric.groups                    {'visual': 8, 'functional': 8, 'quantitative': 8}
+OK   rubric.fields                    []
+OK   rubric.scoreSheetRows            rows=24 blank=True
+OK   rubric.scoreSheetIds             score_sheet ids == rubric ids
+OK   rubric.idsUnique                 unique=24
+OK   contrast.body                    minBody=6.07
+OK   contrast.ui                      minUi=5.35
+OK   expected.meta                    field 'meta' equals recomputed value
+OK   expected.catalog                 field 'catalog' equals recomputed value
+OK   expected.homepage                field 'homepage' equals recomputed value
+OK   expected.productsDefault         field 'productsDefault' equals recomputed value
+OK   expected.queries                 field 'queries' equals recomputed value
+OK   expected.selection               field 'selection' equals recomputed value
+OK   expected.scenarios               field 'scenarios' equals recomputed value
+OK   expected.compare                 field 'compare' equals recomputed value
+OK   expected.inquiry                 field 'inquiry' equals recomputed value
+OK   expected.contrast                field 'contrast' equals recomputed value
+OK   expected.rubric                  field 'rubric' equals recomputed value
+OK   expected.negativeChecks          field 'negativeChecks' equals recomputed value
+OK   negative.compareFourth           tampered 4 款 -> FAIL
+OK   negative.inquiryMissingRequired  只填 3/4 必填 -> FAIL（message）
+OK   positive.compareThree            3 款合法对照 -> PASS
+OK   positive.inquiryComplete         四项齐全 -> PASS
+NEGATIVE CHECK 1 第4款误入对照 -> FAIL (expected FAIL)
+NEGATIVE CHECK 2 询价必填缺一（缺询价说明） -> FAIL (expected FAIL) errors=message
+POSITIVE CONTROL compare3=PASS inquiryComplete=PASS
+METRICS catalog=models:18 series:5 totalWeightKg:6469 minTorqueNm:160 maxTorqueNm:42000
+METRICS selection.default=['JCR-090', 'JCB-180'] selection.outdoor=['JCR-090'] selection.hightemp=['JCB-180'] selection.corrosive=[]
+METRICS queries.q2_combined=['JCR-090', 'JCR-110', 'JCP-090'] queries.keyword_only.count=6 queries.torque_only=['JCP-120', 'JCB-180', 'JCB-220', 'JCB-260', 'JCD-225', 'JCD-280', 'JCD-340', 'JCD-400']
+METRICS contrast.minBody=6.07 contrast.minUi=5.35
+RUBRIC criteria=24 groups={"visual": 8, "functional": 8, "quantitative": 8}
+EXPECTED_FILE matched
+ORACLE_OK checks=28 failed=0

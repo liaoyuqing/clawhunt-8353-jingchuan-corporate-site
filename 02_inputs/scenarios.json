@@ -1,0 +1,180 @@
+{
+  "meta": {
+    "dataset": "霁川精密传动合成行业场景",
+    "version": "1.0.0",
+    "synthetic": true,
+    "disclaimer": "行业名称与工况阈值均为教学/评测用的合成设定，不来自真实客户项目。"
+  },
+  "scenarios": [
+    {
+      "slug": "warehouse-conveyor",
+      "name": "智能仓储输送线",
+      "kicker": "节拍与可用率",
+      "summary": "多层穿梭车接驳段与箱式皮带线需要频繁启停、连续 16 小时运行；空间紧凑，底脚安装，噪声敏感区域要求额定噪声不超过 68 dB。",
+      "challenge": "启停频繁导致电机启动冲击，减速机选型过小会带来温升与早期磨损；过大则增加体积和能耗。",
+      "metrics": [
+        {
+          "label": "设计负载",
+          "value": "500 N·m"
+        },
+        {
+          "label": "目标输出转速",
+          "value": "60 r/min"
+        },
+        {
+          "label": "工况等级",
+          "value": "常规（8–16 小时/日）"
+        }
+      ],
+      "defaultConditions": {
+        "loadTorqueNm": 500,
+        "serviceGrade": "standard",
+        "outputSpeedRpm": 60,
+        "environment": "indoor",
+        "mounting": "foot",
+        "noiseSensitive": false,
+        "foodContact": false
+      },
+      "focusTags": [
+        "输送",
+        "包装"
+      ]
+    },
+    {
+      "slug": "lithium-slurry",
+      "name": "锂电材料搅拌",
+      "kicker": "浆料均匀性与扭矩裕度",
+      "summary": "高固含量浆料在 95 r/min 下持续搅拌，启动扭矩约为额定值的 1.6 倍；机座需法兰安装并具备良好的散热与密封。",
+      "challenge": "浆料黏度随批次波动，额定扭矩必须覆盖启动冲击；搅拌轴对同轴度与背隙敏感。",
+      "metrics": [
+        {
+          "label": "设计负载",
+          "value": "1200 N·m"
+        },
+        {
+          "label": "目标输出转速",
+          "value": "95 r/min"
+        },
+        {
+          "label": "工况等级",
+          "value": "常规（8–16 小时/日）"
+        }
+      ],
+      "defaultConditions": {
+        "loadTorqueNm": 1200,
+        "serviceGrade": "standard",
+        "outputSpeedRpm": 95,
+        "environment": "indoor",
+        "mounting": "flange",
+        "noiseSensitive": false,
+        "foodContact": false
+      },
+      "focusTags": [
+        "搅拌",
+        "锂电"
+      ]
+    },
+    {
+      "slug": "food-filling",
+      "name": "食品包装灌装",
+      "kicker": "冲洗、食品级与低背隙",
+      "summary": "灌装线与搅拌罐每班次进行 IP65 级冲洗，接触区要求食品级涂层与润滑脂；设备需法兰安装，包装追标要求低背隙。",
+      "challenge": "冲洗水汽进入箱体造成润滑失效；普通涂层不符合食品车间的清洁要求；背隙过大导致灌装量偏差。",
+      "metrics": [
+        {
+          "label": "设计负载",
+          "value": "200 N·m"
+        },
+        {
+          "label": "目标输出转速",
+          "value": "180 r/min"
+        },
+        {
+          "label": "工况等级",
+          "value": "常规（8–16 小时/日）"
+        }
+      ],
+      "defaultConditions": {
+        "loadTorqueNm": 200,
+        "serviceGrade": "standard",
+        "outputSpeedRpm": 180,
+        "environment": "washdown",
+        "mounting": "flange",
+        "noiseSensitive": false,
+        "foodContact": true
+      },
+      "focusTags": [
+        "食品",
+        "冲洗"
+      ]
+    },
+    {
+      "slug": "port-conveyor",
+      "name": "港口皮带机与装船",
+      "kicker": "重载、户外与长周期运行",
+      "summary": "露天码头连续 24 小时运行，启动与落料冲击大，环境潮湿且含盐雾；底脚安装的大型工业齿轮箱需要 IP66 防护。",
+      "challenge": "户外潮湿导致箱体锈蚀与进水；重载启动使齿面承受冲击载荷；停机损失高，要求高可靠性与可预测交期。",
+      "metrics": [
+        {
+          "label": "设计负载",
+          "value": "6000 N·m"
+        },
+        {
+          "label": "目标输出转速",
+          "value": "20 r/min"
+        },
+        {
+          "label": "工况等级",
+          "value": "重载（冲击/连续 24 小时）"
+        }
+      ],
+      "defaultConditions": {
+        "loadTorqueNm": 6000,
+        "serviceGrade": "heavy",
+        "outputSpeedRpm": 20,
+        "environment": "outdoor",
+        "mounting": "foot",
+        "noiseSensitive": false,
+        "foodContact": false
+      },
+      "focusTags": [
+        "重载",
+        "皮带机"
+      ]
+    },
+    {
+      "slug": "municipal-water",
+      "name": "市政污水处理",
+      "kicker": "户外潮湿与低速大扭矩",
+      "summary": "刮泥机与回流泵长期在户外潮湿环境运行，目标输出转速 40 r/min，常规 8–16 小时/日；需 IP65 以上防护并便于维护。",
+      "challenge": "潮湿与污泥腐蚀使普通防护等级的箱体寿命缩短；低速工况需要足够的扭矩裕度与可更换的密封件。",
+      "metrics": [
+        {
+          "label": "设计负载",
+          "value": "1500 N·m"
+        },
+        {
+          "label": "目标输出转速",
+          "value": "40 r/min"
+        },
+        {
+          "label": "工况等级",
+          "value": "常规（8–16 小时/日）"
+        }
+      ],
+      "defaultConditions": {
+        "loadTorqueNm": 1500,
+        "serviceGrade": "standard",
+        "outputSpeedRpm": 40,
+        "environment": "outdoor",
+        "mounting": "any",
+        "noiseSensitive": false,
+        "foodContact": false
+      },
+      "focusTags": [
+        "污水处理",
+        "户外"
+      ]
+    }
+  ]
+}

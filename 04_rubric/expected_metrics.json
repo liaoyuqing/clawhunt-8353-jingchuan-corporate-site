@@ -1,0 +1,722 @@
+{
+  "catalog": {
+    "foodGradeModels": [
+      "JCR-090",
+      "JCP-042",
+      "JCP-060",
+      "JCP-090"
+    ],
+    "ipCounts": {
+      "IP54": 1,
+      "IP55": 4,
+      "IP65": 6,
+      "IP66": 7
+    },
+    "maxRatedTorqueNm": 42000,
+    "minRatedTorqueNm": 160,
+    "models": 18,
+    "series": 5,
+    "seriesCounts": {
+      "JCB": 3,
+      "JCD": 4,
+      "JCH": 3,
+      "JCP": 4,
+      "JCR": 4
+    },
+    "totalWeightKg": 6469
+  },
+  "compare": {
+    "maxCompare": 3,
+    "sampleModels": [
+      "JCR-070",
+      "JCP-090",
+      "JCB-220"
+    ],
+    "table": [
+      {
+        "display": [
+          "720 N·m",
+          "1250 N·m",
+          "6200 N·m"
+        ],
+        "key": "ratedTorqueNm",
+        "label": "额定扭矩"
+      },
+      {
+        "display": [
+          "20.0:1",
+          "25.0:1",
+          "35.0:1"
+        ],
+        "key": "ratio",
+        "label": "减速比"
+      },
+      {
+        "display": [
+          "75.0 r/min",
+          "120.0 r/min",
+          "42.9 r/min"
+        ],
+        "key": "outputSpeedRpm",
+        "label": "输出转速"
+      },
+      {
+        "display": [
+          "1.50 kW",
+          "3.00 kW",
+          "11.00 kW"
+        ],
+        "key": "ratedPowerKw",
+        "label": "额定功率"
+      },
+      {
+        "display": [
+          "97.0%",
+          "96.0%",
+          "92.0%"
+        ],
+        "key": "efficiencyPct",
+        "label": "传动效率"
+      },
+      {
+        "display": [
+          "62 kg",
+          "62 kg",
+          "360 kg"
+        ],
+        "key": "weightKg",
+        "label": "重量"
+      },
+      {
+        "display": [
+          "520 × 320 × 330 mm",
+          "380 × 280 × 280 mm",
+          "880 × 640 × 580 mm"
+        ],
+        "key": "dimensionsMm",
+        "label": "外形尺寸（长×宽×高）"
+      },
+      {
+        "display": [
+          "±3 mm",
+          "±2 mm",
+          "±5 mm"
+        ],
+        "key": "dimensionsToleranceMm",
+        "label": "尺寸公差"
+      },
+      {
+        "display": [
+          "≤12 arcmin",
+          "≤6 arcmin",
+          "≤25 arcmin"
+        ],
+        "key": "backlashArcmin",
+        "label": "背隙"
+      },
+      {
+        "display": [
+          "IP55",
+          "IP65",
+          "IP65"
+        ],
+        "key": "ipRating",
+        "label": "防护等级"
+      },
+      {
+        "display": [
+          "-15 ~ 60 °C",
+          "-10 ~ 60 °C",
+          "-10 ~ 70 °C"
+        ],
+        "key": "tempRange",
+        "label": "工作温度"
+      },
+      {
+        "display": [
+          "底脚 / 法兰",
+          "法兰 / 底脚",
+          "底脚 / 法兰"
+        ],
+        "key": "mountings",
+        "label": "安装方式"
+      },
+      {
+        "display": [
+          "64 dB",
+          "62 dB",
+          "72 dB"
+        ],
+        "key": "noiseDb",
+        "label": "额定噪声"
+      },
+      {
+        "display": [
+          "3 周",
+          "4 周",
+          "6 周"
+        ],
+        "key": "leadTimeWeeks",
+        "label": "标准交期"
+      }
+    ]
+  },
+  "contrast": {
+    "body": [
+      {
+        "bg": "paper",
+        "fg": "ink-900",
+        "pass": true,
+        "ratio": 16.82
+      },
+      {
+        "bg": "paper",
+        "fg": "ink-700",
+        "pass": true,
+        "ratio": 11.28
+      },
+      {
+        "bg": "paper",
+        "fg": "ink-500",
+        "pass": true,
+        "ratio": 6.48
+      },
+      {
+        "bg": "canvas",
+        "fg": "ink-700",
+        "pass": true,
+        "ratio": 10.56
+      },
+      {
+        "bg": "canvas",
+        "fg": "ink-500",
+        "pass": true,
+        "ratio": 6.07
+      },
+      {
+        "bg": "paper",
+        "fg": "brand-700",
+        "pass": true,
+        "ratio": 7.26
+      },
+      {
+        "bg": "brand-050",
+        "fg": "brand-700",
+        "pass": true,
+        "ratio": 6.65
+      },
+      {
+        "bg": "canvas",
+        "fg": "brand-700",
+        "pass": true,
+        "ratio": 6.79
+      },
+      {
+        "bg": "paper",
+        "fg": "accent-700",
+        "pass": true,
+        "ratio": 6.25
+      },
+      {
+        "bg": "paper",
+        "fg": "brand-900",
+        "pass": true,
+        "ratio": 12.3
+      },
+      {
+        "bg": "brand-050",
+        "fg": "ink-900",
+        "pass": true,
+        "ratio": 15.43
+      }
+    ],
+    "minBody": 6.07,
+    "minUi": 5.35,
+    "ui": [
+      {
+        "bg": "brand-700",
+        "fg": "paper",
+        "pass": true,
+        "ratio": 7.26
+      },
+      {
+        "bg": "brand-900",
+        "fg": "paper",
+        "pass": true,
+        "ratio": 12.3
+      },
+      {
+        "bg": "brand-600",
+        "fg": "paper",
+        "pass": true,
+        "ratio": 5.66
+      },
+      {
+        "bg": "accent-100",
+        "fg": "accent-700",
+        "pass": true,
+        "ratio": 5.35
+      },
+      {
+        "bg": "danger-050",
+        "fg": "danger-700",
+        "pass": true,
+        "ratio": 6.43
+      },
+      {
+        "bg": "paper",
+        "fg": "danger-700",
+        "pass": true,
+        "ratio": 7.48
+      },
+      {
+        "bg": "success-050",
+        "fg": "success-700",
+        "pass": true,
+        "ratio": 5.74
+      },
+      {
+        "bg": "paper",
+        "fg": "success-700",
+        "pass": true,
+        "ratio": 6.51
+      },
+      {
+        "bg": "accent-700",
+        "fg": "paper",
+        "pass": true,
+        "ratio": 6.25
+      },
+      {
+        "bg": "danger-700",
+        "fg": "paper",
+        "pass": true,
+        "ratio": 7.48
+      }
+    ]
+  },
+  "homepage": {
+    "industryCount": 5,
+    "modelCount": 18,
+    "seriesCount": 5
+  },
+  "inquiry": {
+    "companyMax": 40,
+    "companyMin": 2,
+    "messageMax": 500,
+    "messageMin": 10,
+    "nameMax": 20,
+    "nameMin": 2,
+    "quantityMax": 99,
+    "quantityMin": 1,
+    "requiredFields": [
+      "company",
+      "name",
+      "contact",
+      "message"
+    ]
+  },
+  "meta": {
+    "generatedBy": "04_rubric/oracle.py",
+    "note": "全部数值由 02_inputs 独立复算；不导入 03_reference_app 的任何代码。",
+    "rubric": "JC-RUBRIC-1.0"
+  },
+  "negativeChecks": {
+    "compareFourthRejected": true,
+    "inquiryMissingRequiredFails": true
+  },
+  "productsDefault": {
+    "resultCount": 18,
+    "seriesCount": 5
+  },
+  "queries": {
+    "ip_only": {
+      "count": 13,
+      "filter": {
+        "keyword": "",
+        "minIp": 65,
+        "minTorqueNm": null,
+        "mounting": "any",
+        "series": []
+      },
+      "ids": [
+        "JCR-090",
+        "JCR-110",
+        "JCP-060",
+        "JCP-090",
+        "JCP-120",
+        "JCH-075",
+        "JCH-100",
+        "JCB-220",
+        "JCB-260",
+        "JCD-225",
+        "JCD-280",
+        "JCD-340",
+        "JCD-400"
+      ]
+    },
+    "jcr_food": {
+      "count": 1,
+      "filter": {
+        "keyword": "食品",
+        "minIp": null,
+        "minTorqueNm": null,
+        "mounting": "any",
+        "series": [
+          "JCR"
+        ]
+      },
+      "ids": [
+        "JCR-090"
+      ]
+    },
+    "keyword_only": {
+      "count": 6,
+      "filter": {
+        "keyword": "输送",
+        "minIp": null,
+        "minTorqueNm": null,
+        "mounting": "any",
+        "series": []
+      },
+      "ids": [
+        "JCR-050",
+        "JCR-070",
+        "JCR-090",
+        "JCR-110",
+        "JCP-090",
+        "JCB-220"
+      ]
+    },
+    "mounting_shaft": {
+      "count": 3,
+      "filter": {
+        "keyword": "",
+        "minIp": null,
+        "minTorqueNm": null,
+        "mounting": "shaft",
+        "series": []
+      },
+      "ids": [
+        "JCH-050",
+        "JCH-075",
+        "JCH-100"
+      ]
+    },
+    "q2_combined": {
+      "count": 3,
+      "filter": {
+        "keyword": "输送",
+        "minIp": 65,
+        "minTorqueNm": 800,
+        "mounting": "any",
+        "series": [
+          "JCR",
+          "JCP"
+        ]
+      },
+      "ids": [
+        "JCR-090",
+        "JCR-110",
+        "JCP-090"
+      ]
+    },
+    "series_only": {
+      "count": 8,
+      "filter": {
+        "keyword": "",
+        "minIp": null,
+        "minTorqueNm": null,
+        "mounting": "any",
+        "series": [
+          "JCR",
+          "JCP"
+        ]
+      },
+      "ids": [
+        "JCR-050",
+        "JCR-070",
+        "JCR-090",
+        "JCR-110",
+        "JCP-042",
+        "JCP-060",
+        "JCP-090",
+        "JCP-120"
+      ]
+    },
+    "torque_only": {
+      "count": 8,
+      "filter": {
+        "keyword": "",
+        "minIp": null,
+        "minTorqueNm": 3000,
+        "mounting": "any",
+        "series": []
+      },
+      "ids": [
+        "JCP-120",
+        "JCB-180",
+        "JCB-220",
+        "JCB-260",
+        "JCD-225",
+        "JCD-280",
+        "JCD-340",
+        "JCD-400"
+      ]
+    }
+  },
+  "rubric": {
+    "criteria": 24,
+    "groups": {
+      "functional": 8,
+      "quantitative": 8,
+      "visual": 8
+    }
+  },
+  "scenarios": {
+    "food-filling": {
+      "conditions": {
+        "environment": "washdown",
+        "foodContact": true,
+        "loadTorqueNm": 200,
+        "mounting": "flange",
+        "noiseSensitive": false,
+        "outputSpeedRpm": 180,
+        "serviceGrade": "standard"
+      },
+      "recommended": [
+        "JCP-060"
+      ],
+      "requiredTorqueNm": 250.0
+    },
+    "lithium-slurry": {
+      "conditions": {
+        "environment": "indoor",
+        "foodContact": false,
+        "loadTorqueNm": 1200,
+        "mounting": "flange",
+        "noiseSensitive": false,
+        "outputSpeedRpm": 95,
+        "serviceGrade": "standard"
+      },
+      "recommended": [
+        "JCP-120"
+      ],
+      "requiredTorqueNm": 1500.0
+    },
+    "municipal-water": {
+      "conditions": {
+        "environment": "outdoor",
+        "foodContact": false,
+        "loadTorqueNm": 1500,
+        "mounting": "any",
+        "noiseSensitive": false,
+        "outputSpeedRpm": 40,
+        "serviceGrade": "standard"
+      },
+      "recommended": [
+        "JCR-110",
+        "JCB-260",
+        "JCB-220"
+      ],
+      "requiredTorqueNm": 1875.0
+    },
+    "port-conveyor": {
+      "conditions": {
+        "environment": "outdoor",
+        "foodContact": false,
+        "loadTorqueNm": 6000,
+        "mounting": "foot",
+        "noiseSensitive": false,
+        "outputSpeedRpm": 20,
+        "serviceGrade": "heavy"
+      },
+      "recommended": [
+        "JCD-340",
+        "JCD-280"
+      ],
+      "requiredTorqueNm": 9600.0
+    },
+    "warehouse-conveyor": {
+      "conditions": {
+        "environment": "indoor",
+        "foodContact": false,
+        "loadTorqueNm": 500,
+        "mounting": "foot",
+        "noiseSensitive": false,
+        "outputSpeedRpm": 60,
+        "serviceGrade": "standard"
+      },
+      "recommended": [
+        "JCR-090",
+        "JCR-070",
+        "JCB-180"
+      ],
+      "requiredTorqueNm": 625.0
+    }
+  },
+  "selection": {
+    "corrosive": {
+      "conditions": {
+        "environment": "corrosive",
+        "foodContact": false,
+        "loadTorqueNm": 800,
+        "mounting": "any",
+        "noiseSensitive": false,
+        "outputSpeedRpm": 60,
+        "serviceGrade": "standard"
+      },
+      "recommended": [],
+      "requiredTorqueNm": 1000.0
+    },
+    "default": {
+      "conditions": {
+        "environment": "indoor",
+        "foodContact": false,
+        "loadTorqueNm": 800,
+        "mounting": "any",
+        "noiseSensitive": false,
+        "outputSpeedRpm": 60,
+        "serviceGrade": "standard"
+      },
+      "recommended": [
+        "JCR-090",
+        "JCB-180"
+      ],
+      "requiredTorqueNm": 1000.0
+    },
+    "food_contact": {
+      "conditions": {
+        "environment": "indoor",
+        "foodContact": true,
+        "loadTorqueNm": 800,
+        "mounting": "any",
+        "noiseSensitive": false,
+        "outputSpeedRpm": 60,
+        "serviceGrade": "standard"
+      },
+      "recommended": [
+        "JCR-090"
+      ],
+      "requiredTorqueNm": 1000.0
+    },
+    "hightemp": {
+      "conditions": {
+        "environment": "hightemp",
+        "foodContact": false,
+        "loadTorqueNm": 800,
+        "mounting": "any",
+        "noiseSensitive": false,
+        "outputSpeedRpm": 60,
+        "serviceGrade": "standard"
+      },
+      "recommended": [
+        "JCB-180"
+      ],
+      "requiredTorqueNm": 1000.0
+    },
+    "load_1200_standard": {
+      "conditions": {
+        "environment": "indoor",
+        "foodContact": false,
+        "loadTorqueNm": 1200,
+        "mounting": "any",
+        "noiseSensitive": false,
+        "outputSpeedRpm": 60,
+        "serviceGrade": "standard"
+      },
+      "recommended": [
+        "JCB-180"
+      ],
+      "requiredTorqueNm": 1500.0
+    },
+    "load_300_heavy": {
+      "conditions": {
+        "environment": "indoor",
+        "foodContact": false,
+        "loadTorqueNm": 300,
+        "mounting": "any",
+        "noiseSensitive": false,
+        "outputSpeedRpm": 60,
+        "serviceGrade": "heavy"
+      },
+      "recommended": [
+        "JCR-090",
+        "JCR-070",
+        "JCB-180"
+      ],
+      "requiredTorqueNm": 480.0
+    },
+    "mounting_shaft": {
+      "conditions": {
+        "environment": "indoor",
+        "foodContact": false,
+        "loadTorqueNm": 800,
+        "mounting": "shaft",
+        "noiseSensitive": false,
+        "outputSpeedRpm": 60,
+        "serviceGrade": "standard"
+      },
+      "recommended": [],
+      "requiredTorqueNm": 1000.0
+    },
+    "noise_sensitive": {
+      "conditions": {
+        "environment": "indoor",
+        "foodContact": false,
+        "loadTorqueNm": 800,
+        "mounting": "any",
+        "noiseSensitive": true,
+        "outputSpeedRpm": 60,
+        "serviceGrade": "standard"
+      },
+      "recommended": [
+        "JCR-090"
+      ],
+      "requiredTorqueNm": 1000.0
+    },
+    "outdoor": {
+      "conditions": {
+        "environment": "outdoor",
+        "foodContact": false,
+        "loadTorqueNm": 800,
+        "mounting": "any",
+        "noiseSensitive": false,
+        "outputSpeedRpm": 60,
+        "serviceGrade": "standard"
+      },
+      "recommended": [
+        "JCR-090"
+      ],
+      "requiredTorqueNm": 1000.0
+    },
+    "washdown": {
+      "conditions": {
+        "environment": "washdown",
+        "foodContact": false,
+        "loadTorqueNm": 800,
+        "mounting": "any",
+        "noiseSensitive": false,
+        "outputSpeedRpm": 60,
+        "serviceGrade": "standard"
+      },
+      "recommended": [
+        "JCR-090"
+      ],
+      "requiredTorqueNm": 1000.0
+    },
+    "zero_load": {
+      "conditions": {
+        "environment": "indoor",
+        "foodContact": false,
+        "loadTorqueNm": 0,
+        "mounting": "any",
+        "noiseSensitive": false,
+        "outputSpeedRpm": 60,
+        "serviceGrade": "standard"
+      },
+      "recommended": [],
+      "requiredTorqueNm": null
+    }
+  }
+}

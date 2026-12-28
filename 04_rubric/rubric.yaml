@@ -1,0 +1,400 @@
+rubric:
+  id: "JC-RUBRIC-1.0"
+  title: "霁川精密传动企业官网 · Visual Coding 中等难度题验收 Rubric"
+  scenario: "企业官网"
+  difficulty: "medium"
+  total_criteria: 24
+  scoring:
+    mode: "binary_per_criterion"
+    partial_credit: false
+    rule: "每条只判 PASS（1 分）或 FAIL（0 分），无部分分；24 条合计 24 分"
+  groups:
+    visual: 8
+    functional: 8
+    quantitative: 8
+  environment:
+    node: ">= 20"
+    viewports: ["1440x900", "390x844"]
+    commands:
+      - "cd 03_reference_app"
+      - "npm ci"
+      - "npm run build"
+      - "npm run preview"
+      - "npm test"
+      - "npm run e2e"
+      - "npm run audit"
+      - "python 04_rubric/oracle.py"
+      - "python tools/check_package.py"
+  evidence_index:
+    unit: "03_reference_app/tests/unit/*.test.ts"
+    e2e: "03_reference_app/tests/e2e/site.spec.ts"
+    checks_log: "verification/checks/ui-states.log"
+    shots: "verification/shots/*.png"
+    oracle_log: "verification/oracle.log"
+    negative_log: "verification/negative-checks.log"
+  judging_notes:
+    - "先按 environment.commands 在干净 clone 中复跑并保存原始退出码，再逐条按 steps 操作与取证。"
+    - "证据优先级：可复跑命令 > 机器可读日志（ui-states.log / oracle.log）> 截图；截图只作画面佐证。"
+    - "判分只看每条 expected 是否成立，不做主观质量加权；不得给部分分。"
+    - "UI 文案里引号括号等标点按界面实际显示比较；数字与机型集合必须精确相等。"
+  criteria:
+    - id: "V1.1"
+      group: "visual"
+      title: "桌面 1440×900 下九个页面无横向溢出、无区块遮挡"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "以 1440×900 视口依次打开：/、/products、/products/JCR-090、/selector、/industries、/compare（先加入 3 款）、/inquiry、/about、/products/NO-SUCH。"
+        - "每页执行 document.documentElement.scrollWidth <= window.innerWidth + 1，并读取 header、main、footer 的 boundingBox。"
+        - "断言 header.bottom <= main.top + 1 且 main.bottom <= footer.top + 1。"
+      expected: "九个页面全部满足页面级无横向溢出，且 header、main、footer、compare-bar 互不遮挡正文；任一页面溢出或区块重叠即 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（V1.1）"
+        - "verification/checks/ui-states.log"
+        - "verification/shots/desktop-*.png"
+      automation: "playwright-core 脚本 + 状态日志"
+    - id: "V1.2"
+      group: "visual"
+      title: "移动 390×844 下九个页面无横向溢出，移动菜单可开合且不遮挡关闭按钮"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "以 390×844 视口依次打开同 V1.1 的九个页面，执行 scrollWidth 检查。"
+        - "在 /products 点击 menu-toggle 打开移动导航，检查 #mobile-menu 及其链接均在视口内、关闭按钮仍可见。"
+        - "按 Escape 后菜单关闭且焦点回到 menu-toggle。"
+      expected: "九个页面均无横向溢出；移动菜单打开时所有链接可点击、关闭按钮可见，Escape 能关闭并归还焦点；否则 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（V1.2）"
+        - "verification/checks/ui-states.log"
+        - "verification/shots/mobile-*.png"
+      automation: "playwright-core 脚本 + 状态日志"
+    - id: "V2.1"
+      group: "visual"
+      title: "字号只取设计令牌"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "运行 npm test，读取 tests/unit/tokens.test.ts 的令牌一致性用例。"
+        - "运行 npm run audit，查看 token-sync 与 token-only-css 两项。"
+        - "在 /products 读取 body、h1、.btn-primary、.filter-hint 的 computed fontSize，应分别为 md、3xl、sm、xs 对应 px 值。"
+      expected: "global.css 与全部 tsx 中没有 font-size 字面量；tokens.css 与 design_tokens.json 完全同步；抽样 computed fontSize ∈ {16px, 36px, 14px, 12px}；全部满足 PASS。"
+      evidence:
+        - "03_reference_app/tests/unit/tokens.test.ts"
+        - "03_reference_app/scripts/audit.mjs"
+        - "03_reference_app/tests/e2e/site.spec.ts（V2.1）"
+      automation: "vitest + audit + playwright"
+    - id: "V2.2"
+      group: "visual"
+      title: "颜色与间距只取设计令牌"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "运行 npm run audit，读取 color-literals 与 token-only-css 两项输出。"
+        - "在 /products 读取 .card 的 padding 与 .product-grid 的 gap，应分别为 24px 与 20px（space-6、space-5）。"
+      expected: "除 tokens.css 与自绘 SVG favicon 外无任何 hex/rgb/hsl 颜色字面量；color、background-color、font-size、gap、padding、margin、border-radius、font-weight、line-height 声明均使用 var(--*) 或允许关键字；抽样间距等于令牌；否则 FAIL。"
+      evidence:
+        - "03_reference_app/tests/unit/tokens.test.ts"
+        - "03_reference_app/scripts/audit.mjs"
+        - "03_reference_app/tests/e2e/site.spec.ts（V2.2）"
+      automation: "vitest + audit + playwright"
+    - id: "V3.1"
+      group: "visual"
+      title: "正文文本对比度 ≥ 4.5:1"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "运行 python 04_rubric/oracle.py，读取 contrast.body 各对与最小值。"
+        - "核对 design_tokens.json 的 contrastPairs.body：ink-900/paper、ink-700/paper、ink-500/paper、ink-700/canvas、ink-500/canvas、brand-700/paper、brand-700/brand-050、brand-700/canvas、accent-700/paper、brand-900/paper、ink-900/brand-050。"
+      expected: "上述 11 对按 WCAG 2.x 相对亮度公式复算全部 ≥ 4.5:1（报告的最小值为 ink-500 on canvas = 6.07）；任一对 < 4.5 即 FAIL。"
+      evidence:
+        - "04_rubric/oracle.py"
+        - "04_rubric/expected_metrics.json（contrast.body）"
+        - "verification/oracle.log"
+      automation: "oracle 独立复算"
+    - id: "V3.2"
+      group: "visual"
+      title: "按钮、徽标与状态文本对比度 ≥ 4.5:1"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "运行 python 04_rubric/oracle.py，读取 contrast.ui 各对与最小值。"
+        - "核对 10 对：paper/brand-700、paper/brand-900、paper/brand-600、accent-700/accent-100、danger-700/danger-050、danger-700/paper、success-700/success-050、success-700/paper、paper/accent-700、paper/danger-700。"
+      expected: "10 对全部 ≥ 4.5:1（报告的最小值为 accent-700 on accent-100 = 5.35）；任一对 < 4.5 即 FAIL。"
+      evidence:
+        - "04_rubric/oracle.py"
+        - "04_rubric/expected_metrics.json（contrast.ui）"
+        - "verification/oracle.log"
+      automation: "oracle 独立复算"
+    - id: "V4.1"
+      group: "visual"
+      title: "键盘焦点全程可见，跳过导航可用"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "在 /products 与 /selector 从页面顶部连续按 Tab 20 次，每次读取 activeElement 的 computed outlineStyle 与 outlineWidth。"
+        - "第一次 Tab 应聚焦 .skip-link 且其 top 进入视口；其余停靠点应为可交互元素且 outlineStyle=solid、outlineWidth=3px。"
+      expected: "两个页面所有键盘停靠点均可辨认焦点（3px 实线焦点环），skip-link 首个可聚焦且可见；出现无 outline 的可交互停靠点即 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（V4.1）"
+        - "verification/checks/ui-states.log"
+      automation: "playwright-core 键盘遍历"
+    - id: "V4.2"
+      group: "visual"
+      title: "每个页面恰好一个 h1，标题层级不跳级"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "在九个页面按 DOM 顺序收集 h1–h6 的层级序列。"
+        - "统计 h1 数量，并检查相邻标题级别增量不超过 1（例如 h1 后可直接 h2，不得 h1 后直接 h3）。"
+      expected: "九个页面均为恰好 1 个 h1 且无跳级（允许同级重复）；任一页面 h1 数量不为 1 或出现 h2→h4 等跳级即 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（V4.2）"
+        - "verification/checks/ui-states.log"
+      automation: "playwright-core DOM 断言"
+    - id: "F1.1"
+      group: "functional"
+      title: "系列筛选支持多选并即时更新计数"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "打开 /products，读取 result-count，应为「共 18 款机型」。"
+        - "点击 series-chip-JCR 与 series-chip-JCP，检查两个 chip 的 aria-pressed=true、result-count 文本为「共 8 款机型」、卡片数 8。"
+        - "再点击 series-chip-JCR 取消选择，剩余应为 JCP 4 款。"
+      expected: "计数与卡片随点击即时变化且无需提交按钮：18 → 8 → 4；两个 chip 选中态正确；任一步计数或集合不符即 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（F1.1）"
+        - "verification/checks/ui-states.log"
+        - "verification/shots/desktop-products-filtered.png"
+      automation: "playwright-core"
+    - id: "F1.2"
+      group: "functional"
+      title: "关键词叠加系列筛选即时更新且可清空/重置"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "在 /products 选中 JCR 与 JCP，在 filter-keyword 输入「输送」。"
+        - "断言 result-count 为「共 5 款机型」，卡片型号集合为 JCR-050、JCR-070、JCR-090、JCR-110、JCP-090。"
+        - "清空关键词应为 8 款；点击 filter-reset 应为 18 款且两个系列 chip 取消选中。"
+      expected: "系列与关键词按 AND 叠加、关键词按型号/名称/系列名/标签包含匹配（不区分大小写），计数与集合精确一致；否则 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（F1.2）"
+        - "04_rubric/expected_metrics.json（queries.series_only、queries.q2_combined）"
+        - "verification/checks/ui-states.log"
+      automation: "playwright-core"
+    - id: "F2.1"
+      group: "functional"
+      title: "工况选型建议随工况变化，包含空态"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "打开 /selector，记录默认推荐：应为 JCR-090、JCB-180。"
+        - "依次把 cond-environment 设为 outdoor、hightemp、washdown、corrosive，记录每次推荐集合。"
+        - "把环境恢复 indoor，cond-loadTorque 改为 1200，再改为 300 且 cond-serviceGrade 设为 heavy，记录每次集合。"
+      expected: "推荐随条件即时变化：默认 [JCR-090, JCB-180]；outdoor → [JCR-090]；hightemp → [JCB-180]；washdown → [JCR-090]；corrosive → 空态；负载 1200 → [JCB-180]；负载 300 重载 → [JCR-090, JCR-070, JCB-180]；任一集合不符即 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（F2.1）"
+        - "04_rubric/expected_metrics.json（selection）"
+        - "04_rubric/oracle.py"
+        - "verification/shots/desktop-selector-default.png"
+      automation: "playwright-core + oracle"
+    - id: "F2.2"
+      group: "functional"
+      title: "选型条件可回退到默认或场景初始值"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "在 /selector 修改环境、负载后点击 cond-reset，断言表单回到 800、60、standard、indoor、any、未勾选，推荐回到 [JCR-090, JCB-180]。"
+        - "打开 /selector?scenario=warehouse-conveyor，断言初始负载 500、输出 60、工况 standard、环境 indoor、安装 foot、推荐 [JCR-090, JCR-070, JCB-180]；修改后再点 cond-reset 应回到场景初始值。"
+      expected: "两种起点点击恢复按钮后，条件值与推荐集合都精确回到初始状态；任一字段残留即 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（F2.2）"
+        - "04_rubric/expected_metrics.json（selection.default、scenarios.warehouse-conveyor）"
+        - "verification/checks/ui-states.log"
+      automation: "playwright-core"
+    - id: "F3.1"
+      group: "functional"
+      title: "对照最多 3 款，第 4 款被拒，移除后可再添加"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "打开 /products，依次点击 compare-toggle-JCR-050、JCR-070、JCR-090，断言 compare-badge 显示 3/3、compare-bar 出现且列出 3 个型号。"
+        - "点击 compare-toggle-JCR-110（第 4 款），断言对照仍为 3 款且不含 JCR-110。"
+        - "进入 /compare 移除 JCR-050，返回 /products 再点击 compare-toggle-JCR-110，应成功加入且共 3 款。"
+      expected: "对照上限 3 款：3 款满员时第 4 款不进入任何状态；先移除 1 款后第 4 款可加入；对照表列数与本地状态一致；否则 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（F3.1）"
+        - "03_reference_app/tests/unit/compare.test.ts"
+        - "verification/shots/desktop-compare-3.png"
+      automation: "playwright-core + vitest"
+    - id: "F3.2"
+      group: "functional"
+      title: "第 4 款被拒时有可见、可读的错误提示"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "在已选 3 款对照时点击第 4 款 compare-toggle-JCR-110。"
+        - "断言 [data-testid=toast] 具有 role=alert 且文本为「对照最多 3 款机型，请先移除一款后再添加」。"
+        - "断言第 4 款按钮 aria-pressed=false，且 /compare 的列头不含 JCR-110。"
+      expected: "拒绝时 role=alert 提示可见且文案精确，第 4 款按钮保持未选态、对照表不含该型号；提示缺失或仍加入即 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（F3.2）"
+        - "02_inputs/copy.json（comparePage.limitNotice）"
+        - "verification/checks/ui-states.log"
+      automation: "playwright-core"
+    - id: "F4.1"
+      group: "functional"
+      title: "询价清单跨页、跨刷新保留"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "在 /products 点击 inquiry-add-JCR-090 与 inquiry-add-JCP-060，断言 inquiry-badge=2。"
+        - "进入 /products/JCP-060、/about、/inquiry，清单始终为 2 项；在 /inquiry 把 JCR-090 数量改为 2。"
+        - "刷新 /inquiry，再回到 /products，断言清单仍为 2 项且 JCR-090 数量为 2。"
+      expected: "询价清单写入本机存储，跨路由与刷新均保留 2 项和数量 2；任一步丢失或数量回退即 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（F4.1）"
+        - "03_reference_app/src/state/StoreContext.tsx"
+        - "verification/shots/desktop-inquiry-list.png"
+      automation: "playwright-core"
+    - id: "F4.2"
+      group: "functional"
+      title: "询价清单可增删、可清空，数量收敛在 1–99"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "从 /products/JCR-110 点击 detail-inquiry-add 加入清单，断言 inquiry-badge=3。"
+        - "在 /inquiry 点击 inquiry-remove-JCP-060，剩余 2 项；跳转 /about 再返回仍为 2 项。"
+        - "把 JCR-110 数量输入改为 120 应显示 99；改为 0 应显示 1；点击 inquiry-clear 后出现空态，刷新仍为空。"
+      expected: "增删与清空即时生效且跨页保持；数量被夹紧到 1–99 的整数；刷新后空态保持；任一行为不符即 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（F4.2）"
+        - "03_reference_app/tests/unit/inquiry.test.ts"
+        - "verification/checks/ui-states.log"
+      automation: "playwright-core + vitest"
+    - id: "Q1.1"
+      group: "quantitative"
+      title: "默认机型计数 18 与数据一致"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "打开 /products，断言 result-count 文本为「共 18 款机型」，且 [data-testid^=product-card-] 为 18 张。"
+        - "打开 /，断言 home-models-count 的完整文本为「18款机型」。"
+        - "运行 oracle.py，核对 catalog.models=18、homepage.modelCount=18 与 productsDefault.resultCount=18。"
+      expected: "页面计数、卡片数量与 oracle 从 products.json 复算的 18 完全一致，任何一处不符即 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（Q1.1）"
+        - "04_rubric/oracle.py"
+        - "04_rubric/expected_metrics.json（catalog.models、homepage.modelCount）"
+        - "verification/oracle.log"
+      automation: "playwright-core + oracle"
+    - id: "Q1.2"
+      group: "quantitative"
+      title: "默认系列计数 5 与各系列分布一致"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "打开 /products，断言 series-count 为「5 个系列」且 series-chip-* 共 5 个。"
+        - "逐个读取 series-chip-* 内的计数，应为 JCR 4、JCP 4、JCH 3、JCB 3、JCD 4。"
+        - "运行 oracle.py，核对 catalog.seriesCounts 与上述分布一致。"
+      expected: "5 个系列、各系列机型数 4/4/3/3/4 与 products.json 复算一致；否则 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（Q1.2）"
+        - "04_rubric/oracle.py"
+        - "04_rubric/expected_metrics.json（catalog.seriesCounts）"
+      automation: "playwright-core + oracle"
+    - id: "Q2.1"
+      group: "quantitative"
+      title: "组合工况筛选得到精确机型集合"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "在 /products 选中 JCR 与 JCP，关键词输入「输送」，filter-torque 选「≥ 800 N·m」，filter-ip 选「IP65 及以上」。"
+        - "断言 result-count 为「共 3 款机型」，卡片型号集合精确为 JCR-090、JCR-110、JCP-090。"
+        - "运行 oracle.py，核对 queries.q2_combined 的 filter、ids 与 count=3 同上。"
+      expected: "UI 结果集合与 oracle 从 products.json 独立复算的 [JCR-090, JCR-110, JCP-090] 完全一致；多一款、少一款或计数不符即 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（Q2.1）"
+        - "04_rubric/expected_metrics.json（queries.q2_combined）"
+        - "verification/oracle.log"
+        - "verification/shots/desktop-products-filtered.png"
+      automation: "playwright-core + oracle"
+    - id: "Q2.2"
+      group: "quantitative"
+      title: "单项条件集合精确且重置恢复全量"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "清空 /products 所有筛选后只输入关键词「输送」，断言 6 款：JCR-050、JCR-070、JCR-090、JCR-110、JCP-090、JCB-220。"
+        - "只选 filter-torque「≥ 3000 N·m」，断言卡片型号集合与 expected_metrics.queries.torque_only.ids 逐项一致。"
+        - "点击 filter-reset，断言回到「共 18 款机型」。"
+      expected: "关键词单项 6 款集合精确、扭矩单项集合与 oracle 一致、重置恢复 18 款；任一集合不符即 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（Q2.2）"
+        - "04_rubric/expected_metrics.json（queries.keyword_only、queries.torque_only、queries.torque_only.count）"
+        - "03_reference_app/tests/unit/filter.test.ts"
+      automation: "playwright-core + vitest + oracle"
+    - id: "Q3.1"
+      group: "quantitative"
+      title: "对照表数值与单位逐格等于产品目录口径"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "在 /products 加入 JCR-070、JCP-090、JCB-220 三款，进入 /compare。"
+        - "对行 ratedTorqueNm、ratio、outputSpeedRpm、ratedPowerKw、efficiencyPct、weightKg、dimensionsMm 读取三列单元格文本。"
+        - "与 expected_metrics.compare.table 的 display 数组逐格比较；oracle 已从 products.json 用同一格式规则复算。"
+      expected: "7 行 × 3 列共 21 个单元格文本与 expected_metrics.compare.table 完全相同（含 N·m、:1、r/min、kW、%、kg、×mm 单位）；任一格不符即 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（Q3.1）"
+        - "04_rubric/expected_metrics.json（compare.table）"
+        - "04_rubric/oracle.py"
+        - "verification/shots/desktop-compare-3.png"
+      automation: "playwright-core + oracle"
+    - id: "Q3.2"
+      group: "quantitative"
+      title: "对照表公差、精度与环境字段逐格一致"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "在 /compare 对行 dimensionsToleranceMm、backlashArcmin、ipRating、tempRange、mountings、noiseDb、leadTimeWeeks 读取三列单元格文本。"
+        - "与 expected_metrics.compare.table 的 display 数组逐格比较。"
+        - "核对表头三列模型为 JCR-070、JCP-090、JCB-220。"
+      expected: "7 行 × 3 列共 21 个单元格文本与 expected_metrics.compare.table 完全相同（含 ±mm、arcmin、°C、底脚/法兰/轴装、dB、周）；任一格不符即 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（Q3.2）"
+        - "04_rubric/expected_metrics.json（compare.table）"
+        - "04_rubric/oracle.py"
+      automation: "playwright-core + oracle"
+    - id: "Q4.1"
+      group: "quantitative"
+      title: "询价留言 10–500 字边界与实时计数"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "在 /inquiry 已有 JCR-090 清单时，填写公司「霁川测试机械」、联系人「王工」、联系方式 wang@example.com。"
+        - "留言输入 9 个字符提交 → err-message 含「至少 10 个字」，message-counter 显示「已输入 9 / 500 字」，不生成询价单。"
+        - "改为 10 个字符提交 → 生成询价单；点击 inquiry-edit 后输入 500 个字符提交 → 生成；再改为 501 个字符提交 → err-message 含「最多 500 个字」。"
+      expected: "9 字被拒、10 字通过、500 字通过、501 字被拒，计数器始终等于去除首尾空白后的长度；任一边界判断错误即 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（Q4.1）"
+        - "03_reference_app/tests/unit/inquiry.test.ts"
+        - "04_rubric/expected_metrics.json（inquiry.messageMin、inquiry.messageMax）"
+        - "verification/shots/desktop-inquiry-validation.png"
+      automation: "playwright-core + vitest"
+    - id: "Q4.2"
+      group: "quantitative"
+      title: "空值、必填缺一、格式非法与越界均被拦截"
+      weight: 1
+      binary: "PASS 或 FAIL，无部分分"
+      steps:
+        - "在 /inquiry 清单有 1 款机型时直接点击 inquiry-submit，断言 err-company、err-name、err-contact、err-message 全部可见，无 inquiry-success，焦点落在 #inq-company。"
+        - "只填公司、联系人、联系方式（缺询价说明）再提交 → err-message 可见且不生成询价单。"
+        - "联系方式改为「abc」→ err-contact 可见；另开空清单页填齐四项提交 → err-items 可见且不生成询价单。"
+        - "运行 oracle.py 的负向校验 N2（必填缺一）预期判 Q4.2=FAIL。"
+      expected: "四类非法提交均被拦截、逐项报错、不生成询价单，首个错误获得焦点；负向校验 N2 返回 FAIL；任一非法输入生成询价单或负向校验误判 PASS 即 FAIL。"
+      evidence:
+        - "03_reference_app/tests/e2e/site.spec.ts（Q4.2）"
+        - "03_reference_app/tests/unit/inquiry.test.ts"
+        - "04_rubric/oracle.py（negativeChecks）"
+        - "verification/negative-checks.log"
+        - "verification/shots/desktop-inquiry-validation.png"
+      automation: "playwright-core + vitest + oracle"

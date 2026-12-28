@@ -1,0 +1,407 @@
+{
+  "meta": {
+    "dataset": "霁川精密传动官网合成文案",
+    "version": "1.0.0",
+    "synthetic": true
+  },
+  "brand": {
+    "name": "霁川精密传动",
+    "legalName": "霁川精密传动（虚构品牌）",
+    "englishName": "JICHUAN Precision Drives",
+    "tagline": "把每一转，交给合适的传动",
+    "foundedYear": 2012,
+    "location": "霁川智造园 A3 座（虚构地址）",
+    "email": "sales@jingchuan.example",
+    "responsePromise": "询价单提交后 1 个工作日内由应用工程师回复"
+  },
+  "nav": [
+    {
+      "label": "首页",
+      "path": "/"
+    },
+    {
+      "label": "产品中心",
+      "path": "/products"
+    },
+    {
+      "label": "工况选型",
+      "path": "/selector"
+    },
+    {
+      "label": "行业方案",
+      "path": "/industries"
+    },
+    {
+      "label": "关于我们",
+      "path": "/about"
+    }
+  ],
+  "home": {
+    "heroKicker": "企业官网 · 工况选型 · 询价清单",
+    "heroTitle": "按工况找到合适的传动方案，再把询价单一次发清楚",
+    "heroLead": "霁川精密传动提供 5 大系列、18 款标准减速机与工业齿轮箱。选择负载与工作环境，系统按目录参数给出推荐机型，并可把对照结果与询价清单直接发给应用工程师。",
+    "primaryCta": {
+      "label": "按工况选型",
+      "path": "/selector"
+    },
+    "secondaryCta": {
+      "label": "浏览全部机型",
+      "path": "/products"
+    },
+    "stats": [
+      {
+        "key": "series",
+        "value": 5,
+        "unit": "大系列",
+        "label": "斜齿轮 / 行星 / 蜗轮蜗杆 / 摆线针轮 / 工业齿轮箱"
+      },
+      {
+        "key": "models",
+        "value": 18,
+        "unit": "款机型",
+        "label": "标准目录覆盖 160–42000 N·m"
+      },
+      {
+        "key": "industries",
+        "value": 5,
+        "unit": "个行业场景",
+        "label": "仓储、锂电、食品、港口、市政水务"
+      },
+      {
+        "key": "response",
+        "value": 1,
+        "unit": "个工作日",
+        "label": "询价单提交后工程师回复"
+      }
+    ],
+    "sections": {
+      "seriesKicker": "产品系列",
+      "seriesTitle": "五大传动平台，覆盖从精密定位到重载输送",
+      "seriesLead": "每个系列都标注了额定扭矩、减速比、防护等级与安装方式，方便工程师按工况快速缩小范围。",
+      "flowKicker": "三步完成询价",
+      "flowTitle": "选型不必来回邮件确认",
+      "flowSteps": [
+        {
+          "title": "按工况筛选",
+          "body": "输入负载扭矩、输出转速与环境，系统按目录参数筛出候选机型。"
+        },
+        {
+          "title": "对照 ≤3 款",
+          "body": "把最关心的 3 款机型并排放进对照表，逐项核对扭矩、尺寸、公差与防护等级。"
+        },
+        {
+          "title": "生成询价单",
+          "body": "加入询价清单并填写联系方式，系统生成可直接发送给销售的询价单摘要。"
+        }
+      ],
+      "industriesKicker": "行业方案",
+      "industriesTitle": "把常见工况沉淀成可复用的选型起点",
+      "industriesLead": "仓储输送、锂电搅拌、食品灌装、港口皮带机与市政水务，每个场景都给出负载、转速与环境条件。"
+    },
+    "valueProps": [
+      {
+        "title": "参数可追溯",
+        "body": "每款机型的扭矩、尺寸、公差与防护等级都来自同一份合成产品目录，对照表与询价单口径一致。"
+      },
+      {
+        "title": "选型有依据",
+        "body": "推荐结果由负载系数、转速窗口、环境防护与安装方式共同决定，并给出匹配理由。"
+      },
+      {
+        "title": "询价可落地",
+        "body": "询价单包含型号、数量、联系人与工况说明，可直接复制或通过邮件应用发送。"
+      }
+    ],
+    "ctaBand": {
+      "title": "还在为扭矩裕度和安装方式反复确认？",
+      "body": "先用工况选型缩小到 3 款以内，再把询价清单交给应用工程师。",
+      "action": {
+        "label": "开始工况选型",
+        "path": "/selector"
+      }
+    }
+  },
+  "productsPage": {
+    "title": "产品中心",
+    "lead": "按系列、关键词、额定扭矩、防护等级与安装方式组合筛选，结果与计数即时更新。",
+    "keywordLabel": "关键词",
+    "keywordHint": "按型号、名称、系列名或标签做包含匹配，例如：输送、搅拌、食品、冲洗。",
+    "seriesLabel": "产品系列",
+    "torqueLabel": "额定扭矩",
+    "torqueOptions": [
+      {
+        "value": "",
+        "label": "不限"
+      },
+      {
+        "value": "300",
+        "label": "≥ 300 N·m"
+      },
+      {
+        "value": "800",
+        "label": "≥ 800 N·m"
+      },
+      {
+        "value": "1500",
+        "label": "≥ 1500 N·m"
+      },
+      {
+        "value": "3000",
+        "label": "≥ 3000 N·m"
+      },
+      {
+        "value": "10000",
+        "label": "≥ 10000 N·m"
+      }
+    ],
+    "ipLabel": "防护等级",
+    "ipOptions": [
+      {
+        "value": "",
+        "label": "不限"
+      },
+      {
+        "value": "54",
+        "label": "IP54 及以上"
+      },
+      {
+        "value": "55",
+        "label": "IP55 及以上"
+      },
+      {
+        "value": "65",
+        "label": "IP65 及以上"
+      },
+      {
+        "value": "66",
+        "label": "IP66 及以上"
+      }
+    ],
+    "mountingLabel": "安装方式",
+    "mountingOptions": [
+      {
+        "value": "any",
+        "label": "不限"
+      },
+      {
+        "value": "foot",
+        "label": "底脚"
+      },
+      {
+        "value": "flange",
+        "label": "法兰"
+      },
+      {
+        "value": "shaft",
+        "label": "轴装"
+      }
+    ],
+    "resetLabel": "重置筛选",
+    "emptyTitle": "没有符合条件的机型",
+    "emptyBody": "试试放宽额定扭矩或防护等级，或清空关键词后重新筛选。"
+  },
+  "selectorPage": {
+    "title": "工况选型",
+    "lead": "输入负载扭矩、目标输出转速与工作环境，系统按目录参数给出最多 3 款推荐机型。",
+    "formulaNote": "选型规则：所需扭矩 = 负载扭矩 × 工况系数（轻载 1.0 / 常规 1.25 / 重载 1.6）；输出转速在目标值 ±25% 内；再按环境防护、食品接触、安装方式与噪声要求过滤；结果按传动效率从高到低排序，同效率按扭矩裕度从小到大、重量从轻到重。",
+    "disclaimer": "推荐结果用于方案初筛，最终选型以霁川应用工程师确认单为准。",
+    "fields": {
+      "loadTorqueNm": "负载扭矩（N·m）",
+      "outputSpeedRpm": "目标输出转速（r/min）",
+      "serviceGrade": "工况等级",
+      "environment": "工作环境",
+      "mounting": "安装方式",
+      "noiseSensitive": "噪声敏感区域（额定噪声 ≤ 68 dB）",
+      "foodContact": "食品接触（需食品级涂层与润滑脂）"
+    },
+    "serviceGrades": [
+      {
+        "value": "light",
+        "label": "轻载（平稳负载，短时运行）"
+      },
+      {
+        "value": "standard",
+        "label": "常规（8–16 小时/日）"
+      },
+      {
+        "value": "heavy",
+        "label": "重载（冲击 / 连续 24 小时）"
+      }
+    ],
+    "environments": [
+      {
+        "value": "indoor",
+        "label": "室内干燥车间"
+      },
+      {
+        "value": "washdown",
+        "label": "食品冲洗（需食品级 + IP65 及以上）"
+      },
+      {
+        "value": "outdoor",
+        "label": "户外或潮湿（需 IP65 及以上）"
+      },
+      {
+        "value": "corrosive",
+        "label": "腐蚀性环境（需 IP66 及以上）"
+      },
+      {
+        "value": "hightemp",
+        "label": "高温车间（60°C 以上，需耐温上限 ≥ 70°C）"
+      }
+    ],
+    "resetLabel": "恢复默认工况",
+    "emptyTitle": "当前工况下暂无匹配机型",
+    "emptyBody": "可适当降低负载扭矩、放宽目标转速，或把环境要求调整为室内干燥后重试。"
+  },
+  "comparePage": {
+    "title": "机型对照",
+    "lead": "最多同时对照 3 款机型，所有数值、单位与公差均直接读取产品目录。",
+    "emptyTitle": "对照表还是空的",
+    "emptyBody": "去产品中心挑选最多 3 款机型加入对照，再回来逐项核对参数。",
+    "limitNotice": "对照最多 3 款机型，请先移除一款后再添加"
+  },
+  "inquiryPage": {
+    "title": "联系与询价",
+    "lead": "确认询价清单后填写联系信息，系统生成包含型号、数量与工况说明的询价单摘要，可直接复制或通过邮件应用发送。",
+    "listTitle": "询价清单",
+    "formTitle": "填写询价信息",
+    "fields": {
+      "company": "公司名称",
+      "name": "联系人",
+      "contact": "联系方式（邮箱或手机）",
+      "message": "询价说明"
+    },
+    "hints": {
+      "company": "2–40 个字",
+      "name": "2–20 个字",
+      "contact": "例如 name@company.example 或 11 位手机号",
+      "message": "10–500 字，请说明工况、数量或其他要求"
+    },
+    "messageCounterPrefix": "已输入 ",
+    "messageCounterSuffix": " / 500 字",
+    "submitLabel": "生成询价单",
+    "clearLabel": "清空清单",
+    "emptyTitle": "询价清单为空",
+    "emptyBody": "先在产品中心或详情页把机型加入询价清单，再填写联系信息。",
+    "successTitle": "询价单已生成",
+    "successNote": "这是本地生成的询价单摘要，未发送到服务器。请复制摘要或通过邮件应用发送给 sales@jingchuan.example。"
+  },
+  "about": {
+    "title": "关于霁川",
+    "lead": "霁川精密传动是一家虚构的中型精密传动设备厂商，专注把工况语言翻译成可核对的选型参数。",
+    "story": [
+      "2012 年，三位传动工程师在霁川智造园的一间试验车间里，决定把减速机选型中反复出现的扭矩裕度、安装方式与防护等级问题，做成工程师可以直接使用的公开目录。",
+      "今天，霁川以 5 大产品系列、18 款标准机型服务仓储物流、锂电材料、食品包装、港口码头与市政水务等场景。每一款机型都给出额定扭矩、减速比、输出转速、效率、背隙、防护等级、工作温度、安装方式、重量、外形尺寸与尺寸公差。",
+      "本页面及全部产品数据为 Visual Coding 评测任务中的合成虚构内容，不对应任何真实企业、产品、客户或生产数据。"
+    ],
+    "values": [
+      {
+        "title": "参数透明",
+        "body": "目录里的每个数字都能在对照表与询价单中找到同一口径。"
+      },
+      {
+        "title": "按工况沟通",
+        "body": "先问负载、转速与环境，再谈型号与价格。"
+      },
+      {
+        "title": "可核对",
+        "body": "推荐结果附带匹配理由，选型门槛与系数完全公开。"
+      }
+    ],
+    "milestones": [
+      {
+        "year": "2012",
+        "event": "霁川试验车间成立，开始合成目录与选型规则的内部验证。"
+      },
+      {
+        "year": "2016",
+        "event": "R 系列斜齿轮减速机形成 4 个机座的完整型谱。"
+      },
+      {
+        "year": "2020",
+        "event": "P 系列行星与 B 系列摆线针轮补齐精密与重载两条产品线。"
+      },
+      {
+        "year": "2024",
+        "event": "D 系列工业齿轮箱上线，最大额定扭矩达到 42000 N·m。"
+      },
+      {
+        "year": "2026",
+        "event": "官网上线工况选型、机型对照与询价清单联动功能。"
+      }
+    ]
+  },
+  "footer": {
+    "note": "本网站为合成虚构品牌示例，全部产品与文案均为评测用数据。",
+    "columns": [
+      {
+        "title": "产品",
+        "links": [
+          {
+            "label": "R 系列斜齿轮减速机",
+            "path": "/products?series=JCR"
+          },
+          {
+            "label": "P 系列行星齿轮减速机",
+            "path": "/products?series=JCP"
+          },
+          {
+            "label": "H 系列蜗轮蜗杆减速机",
+            "path": "/products?series=JCH"
+          },
+          {
+            "label": "B 系列摆线针轮减速机",
+            "path": "/products?series=JCB"
+          },
+          {
+            "label": "D 系列工业齿轮箱",
+            "path": "/products?series=JCD"
+          }
+        ]
+      },
+      {
+        "title": "工具",
+        "links": [
+          {
+            "label": "工况选型",
+            "path": "/selector"
+          },
+          {
+            "label": "机型对照",
+            "path": "/compare"
+          },
+          {
+            "label": "询价清单",
+            "path": "/inquiry"
+          }
+        ]
+      },
+      {
+        "title": "了解霁川",
+        "links": [
+          {
+            "label": "行业方案",
+            "path": "/industries"
+          },
+          {
+            "label": "关于我们",
+            "path": "/about"
+          },
+          {
+            "label": "联系与询价",
+            "path": "/inquiry"
+          }
+        ]
+      }
+    ]
+  },
+  "notFound": {
+    "title": "页面不存在",
+    "body": "你访问的页面或机型编号不存在，可以回到产品中心重新查找。",
+    "action": {
+      "label": "返回产品中心",
+      "path": "/products"
+    }
+  }
+}

@@ -1,0 +1,1309 @@
+{
+  "generatedAt": "2026-12-28T22:42:37Z",
+  "generator": "tools/build_provenance.py",
+  "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+  "licenseOwner": "05_sources/LICENSE-OWNER.md",
+  "licenseCode": "MIT",
+  "entries": [
+    {
+      "name": ".gitignore",
+      "path": ".gitignore",
+      "bytes": 127,
+      "sha256": "c0803dab9b6b5e85c8a27d35a5af92c5f4a890a67a5903ee7caf47b8ad924b18",
+      "role": "根元数据",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT / 项目合成素材授权 1.0",
+      "source": "本仓库自产（根元数据）"
+    },
+    {
+      "name": "acceptance-map.md",
+      "path": "01_brief/acceptance-map.md",
+      "bytes": 11562,
+      "sha256": "82adc93e4c6348c44b1d08a473ff3b3d31916dca4dfaa00362ea9ae7e28e97de",
+      "role": "原始需求文档",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（原始需求文档）"
+    },
+    {
+      "name": "final-brief.md",
+      "path": "01_brief/final-brief.md",
+      "bytes": 4980,
+      "sha256": "cc15bf40b4e074553116e9980ee4c780304987898bb6925c459d51f3d02de857",
+      "role": "原始需求文档",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（原始需求文档）"
+    },
+    {
+      "name": "round-01-brand-site.md",
+      "path": "01_brief/round-01-brand-site.md",
+      "bytes": 2655,
+      "sha256": "56f5960d40d817dde37c97bfd06422fffbcd4bb05b33e408eacaf80fd2004faa",
+      "role": "原始需求文档",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（原始需求文档）"
+    },
+    {
+      "name": "round-02-selection-compare.md",
+      "path": "01_brief/round-02-selection-compare.md",
+      "bytes": 4402,
+      "sha256": "da4d52aad9ad5b36436f8a62be2d12d3ea3835dfff644d20b322da2f8a10c986",
+      "role": "原始需求文档",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（原始需求文档）"
+    },
+    {
+      "name": "round-03-inquiry-a11y.md",
+      "path": "01_brief/round-03-inquiry-a11y.md",
+      "bytes": 4259,
+      "sha256": "4115e0427d9e62af001f6e6dda2b7d0737b9c9c076358076ef870f30c9095d59",
+      "role": "原始需求文档",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（原始需求文档）"
+    },
+    {
+      "name": "topic-uniqueness.md",
+      "path": "01_brief/topic-uniqueness.md",
+      "bytes": 1561,
+      "sha256": "1c14ed864b49c82b7a163fbd1c7dbdcc21131b7f0952a053ef2872455a51d02e",
+      "role": "原始需求文档",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（原始需求文档）"
+    },
+    {
+      "name": "color-swatches.svg",
+      "path": "02_inputs/brand/color-swatches.svg",
+      "bytes": 6167,
+      "sha256": "7ff210aee1dcea63da2b5be45e1423efbeb69e87f2cdefdafd27bec7c0d51e66",
+      "role": "自绘品牌素材（SVG）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘品牌素材（SVG））"
+    },
+    {
+      "name": "icon-set.svg",
+      "path": "02_inputs/brand/icon-set.svg",
+      "bytes": 4156,
+      "sha256": "20a95617825ffa15419bf91f936af84b2171ac73e612a9f61d1955a874858f89",
+      "role": "自绘品牌素材（SVG）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘品牌素材（SVG））"
+    },
+    {
+      "name": "logo-lockup.svg",
+      "path": "02_inputs/brand/logo-lockup.svg",
+      "bytes": 983,
+      "sha256": "538f0c3340c8270400c806153a1958d8aca2177e8aa439922547a542bc637b38",
+      "role": "自绘品牌素材（SVG）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘品牌素材（SVG））"
+    },
+    {
+      "name": "logo-mark.svg",
+      "path": "02_inputs/brand/logo-mark.svg",
+      "bytes": 685,
+      "sha256": "48ee800e5fdc900d0703057205aec57ea0018fb861e7683fbda1f9e1b69a2a30",
+      "role": "自绘品牌素材（SVG）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘品牌素材（SVG））"
+    },
+    {
+      "name": "component-interaction.md",
+      "path": "02_inputs/component-interaction.md",
+      "bytes": 13341,
+      "sha256": "6424b6accee766d8064a6c2ea617b61e0edef00ee6483f0f67f28e5c27a27113",
+      "role": "合成输入数据/说明/生成器脚本",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（合成输入数据/说明/生成器脚本）"
+    },
+    {
+      "name": "copy.json",
+      "path": "02_inputs/copy.json",
+      "bytes": 13572,
+      "sha256": "dad456fab8f479d5c851fca8aed9efd9338393681ba0fe2001f3c508d23ec573",
+      "role": "合成输入数据/说明/生成器脚本",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（合成输入数据/说明/生成器脚本）"
+    },
+    {
+      "name": "design_tokens.json",
+      "path": "02_inputs/design_tokens.json",
+      "bytes": 3595,
+      "sha256": "787a01ac5a75b5e16f054b53b44f30c56c4b3da0a9be5023e015b4f96cecc571",
+      "role": "合成输入数据/说明/生成器脚本",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（合成输入数据/说明/生成器脚本）"
+    },
+    {
+      "name": "generate_catalog.py",
+      "path": "02_inputs/generate_catalog.py",
+      "bytes": 22124,
+      "sha256": "53dbe683819c2ce5f7a78552d0bd66c91b1a7824c15cadda25343a6712f3213d",
+      "role": "合成输入数据/说明/生成器脚本",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（合成输入数据/说明/生成器脚本）"
+    },
+    {
+      "name": "compare-desktop.png",
+      "path": "02_inputs/mockups/compare-desktop.png",
+      "bytes": 79170,
+      "sha256": "b045e48ca4de7e5ddf350f9160162b1a7b2a4f08f54a3ace54037e71720f6a84",
+      "role": "自绘设计稿（SVG 源 + PNG 渲染）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘设计稿（SVG 源 + PNG 渲染））"
+    },
+    {
+      "name": "compare-desktop.svg",
+      "path": "02_inputs/mockups/compare-desktop.svg",
+      "bytes": 17784,
+      "sha256": "3eac1b9a7d9a8026df3dba358d8d57bb70234b0cf07e35c68ab78dc334e0b023",
+      "role": "自绘设计稿（SVG 源 + PNG 渲染）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘设计稿（SVG 源 + PNG 渲染））"
+    },
+    {
+      "name": "design-board.png",
+      "path": "02_inputs/mockups/design-board.png",
+      "bytes": 146415,
+      "sha256": "968aabdb550758ddf49f3ee6d8442e0b5ff193a9d917e9dc662b9c3391aa229d",
+      "role": "自绘设计稿（SVG 源 + PNG 渲染）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘设计稿（SVG 源 + PNG 渲染））"
+    },
+    {
+      "name": "design-board.svg",
+      "path": "02_inputs/mockups/design-board.svg",
+      "bytes": 16833,
+      "sha256": "a0ddf54c2e67e5e46c83808ccc11502b8d6fc4c7efec36682c4cccb470cdfc28",
+      "role": "自绘设计稿（SVG 源 + PNG 渲染）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘设计稿（SVG 源 + PNG 渲染））"
+    },
+    {
+      "name": "home-desktop.png",
+      "path": "02_inputs/mockups/home-desktop.png",
+      "bytes": 113301,
+      "sha256": "3f1332fa1445b05de5ac7177e9a7f7ff9564422db13e9c881827e2fd9b0206e4",
+      "role": "自绘设计稿（SVG 源 + PNG 渲染）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘设计稿（SVG 源 + PNG 渲染））"
+    },
+    {
+      "name": "home-desktop.svg",
+      "path": "02_inputs/mockups/home-desktop.svg",
+      "bytes": 14807,
+      "sha256": "3732045a3405a1560f1fc38d13d55b1da122deaa8d70272674e80e68a8c6d9c5",
+      "role": "自绘设计稿（SVG 源 + PNG 渲染）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘设计稿（SVG 源 + PNG 渲染））"
+    },
+    {
+      "name": "inquiry-desktop.png",
+      "path": "02_inputs/mockups/inquiry-desktop.png",
+      "bytes": 84815,
+      "sha256": "3773750bcaaa6d0b71966f060b302663bdb94e6960ab63ed54131810122bdcb5",
+      "role": "自绘设计稿（SVG 源 + PNG 渲染）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘设计稿（SVG 源 + PNG 渲染））"
+    },
+    {
+      "name": "inquiry-desktop.svg",
+      "path": "02_inputs/mockups/inquiry-desktop.svg",
+      "bytes": 13350,
+      "sha256": "fae3d15971da6cdb5369a34ca960f85db1facf89f40861d86b75e06c2987503a",
+      "role": "自绘设计稿（SVG 源 + PNG 渲染）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘设计稿（SVG 源 + PNG 渲染））"
+    },
+    {
+      "name": "mobile-home.png",
+      "path": "02_inputs/mockups/mobile-home.png",
+      "bytes": 49785,
+      "sha256": "2278143eba8914fbcc673752eecb577140b6241542cbf6564709d6974d79b02f",
+      "role": "自绘设计稿（SVG 源 + PNG 渲染）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘设计稿（SVG 源 + PNG 渲染））"
+    },
+    {
+      "name": "mobile-home.svg",
+      "path": "02_inputs/mockups/mobile-home.svg",
+      "bytes": 7060,
+      "sha256": "a2a501c029e782a11294d0730858e47dbf353cf0bb942c2271667755d486f513",
+      "role": "自绘设计稿（SVG 源 + PNG 渲染）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘设计稿（SVG 源 + PNG 渲染））"
+    },
+    {
+      "name": "mobile-selector.png",
+      "path": "02_inputs/mockups/mobile-selector.png",
+      "bytes": 35633,
+      "sha256": "f2601767829f1caeb6db0cbe0b21d4ebdfd5f05675079c1b2cd82bd096d913e6",
+      "role": "自绘设计稿（SVG 源 + PNG 渲染）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘设计稿（SVG 源 + PNG 渲染））"
+    },
+    {
+      "name": "mobile-selector.svg",
+      "path": "02_inputs/mockups/mobile-selector.svg",
+      "bytes": 6601,
+      "sha256": "e6f95e63a84a6ee37d750c1ffee7f634fe0229d5fe9584066a4649593d98d876",
+      "role": "自绘设计稿（SVG 源 + PNG 渲染）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘设计稿（SVG 源 + PNG 渲染））"
+    },
+    {
+      "name": "products-desktop.png",
+      "path": "02_inputs/mockups/products-desktop.png",
+      "bytes": 105247,
+      "sha256": "195a41b5895e64547bad64a8fb40fc3bb5f16f94206989fa414235f6fdb87904",
+      "role": "自绘设计稿（SVG 源 + PNG 渲染）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘设计稿（SVG 源 + PNG 渲染））"
+    },
+    {
+      "name": "products-desktop.svg",
+      "path": "02_inputs/mockups/products-desktop.svg",
+      "bytes": 28174,
+      "sha256": "540cdc5fc0f11de4ed6f3d28727eb3f9ef06151c98eea944f1926b525e6624b8",
+      "role": "自绘设计稿（SVG 源 + PNG 渲染）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘设计稿（SVG 源 + PNG 渲染））"
+    },
+    {
+      "name": "selector-desktop.png",
+      "path": "02_inputs/mockups/selector-desktop.png",
+      "bytes": 91802,
+      "sha256": "2d86dce165ba51d9704fdf8f51f26f77e38f94531f2a63ffd6c4c58836aa2f84",
+      "role": "自绘设计稿（SVG 源 + PNG 渲染）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘设计稿（SVG 源 + PNG 渲染））"
+    },
+    {
+      "name": "selector-desktop.svg",
+      "path": "02_inputs/mockups/selector-desktop.svg",
+      "bytes": 15601,
+      "sha256": "b61b4be93b7e73e59bd2cc8b00c0b0b932853cf54ac04a34ef7dd300e25565e7",
+      "role": "自绘设计稿（SVG 源 + PNG 渲染）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（自绘设计稿（SVG 源 + PNG 渲染））"
+    },
+    {
+      "name": "products.json",
+      "path": "02_inputs/products.json",
+      "bytes": 25635,
+      "sha256": "6317de9fc84a73e9ddcfe693bcbb927d4e9ff4d6f986e50dedc36a250d8530df",
+      "role": "合成产品目录（generate_catalog.py --seed 20261221 生成）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（合成产品目录（generate_catalog.py --seed 20261221 生成））"
+    },
+    {
+      "name": "scenarios.json",
+      "path": "02_inputs/scenarios.json",
+      "bytes": 5736,
+      "sha256": "afa92ed374c025f4d6f4da20311b935c1e53ea24d2864a7fadf040068cc1784f",
+      "role": "合成输入数据/说明/生成器脚本",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（合成输入数据/说明/生成器脚本）"
+    },
+    {
+      "name": ".gitignore",
+      "path": "03_reference_app/.gitignore",
+      "bytes": 81,
+      "sha256": "b43a07edecc443bb12b9611cd80e76445c049cdf8a7d90386e546b675512c5eb",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "index.html",
+      "path": "03_reference_app/index.html",
+      "bytes": 700,
+      "sha256": "a8bae434ae44517feca5f2a223e8119092734645f64904a58a9bdb40948ecce1",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "package-lock.json",
+      "path": "03_reference_app/package-lock.json",
+      "bytes": 76356,
+      "sha256": "106d5598328da17241b0d6958d8087490ae469011041ac9cb96f4bfb946f2e81",
+      "role": "npm 锁文件（依赖锁定元数据；各依赖许可见 THIRD-PARTY.md）",
+      "author": "npm（package-lock 生成）",
+      "license": "本项目 MIT；依赖按自身许可",
+      "source": "本仓库自产（npm 锁文件（依赖锁定元数据；各依赖许可见 THIRD-PARTY.md））"
+    },
+    {
+      "name": "package.json",
+      "path": "03_reference_app/package.json",
+      "bytes": 1460,
+      "sha256": "0503d319b9efa05983ac7962ab107102e63a2795c18deecb1659d6214f52a189",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "favicon.svg",
+      "path": "03_reference_app/public/favicon.svg",
+      "bytes": 429,
+      "sha256": "55639f00721886ab72c1d6b1304dc043e203abb501ac470c9c2ce040eb4c0a83",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "README.md",
+      "path": "03_reference_app/README.md",
+      "bytes": 8651,
+      "sha256": "d4cf1e5b586efdfe0a456fb753c0b24e3cd1661b2932ea29dafe0a814d3793c7",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "audit.mjs",
+      "path": "03_reference_app/scripts/audit.mjs",
+      "bytes": 7494,
+      "sha256": "3f5a973d29555498bc96d35adf9090113e72659d9f3a2cd2f9640939c127976e",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "capture.mjs",
+      "path": "03_reference_app/scripts/capture.mjs",
+      "bytes": 8851,
+      "sha256": "74c2f85865648b1559781fab32d8f505d11b5b9a330cf4e712728f975ec8848e",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "e2e.mjs",
+      "path": "03_reference_app/scripts/e2e.mjs",
+      "bytes": 47926,
+      "sha256": "b80b9fb602656addc8fecdc35ad2efcba49b258bb938985eb5b696fd9b1f469d",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "sync-inputs.mjs",
+      "path": "03_reference_app/scripts/sync-inputs.mjs",
+      "bytes": 2341,
+      "sha256": "4a45a67eed172de1c0aba00018bc2c9bddddf38a8c47e0a083c71389d1f350f6",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "App.tsx",
+      "path": "03_reference_app/src/App.tsx",
+      "bytes": 1230,
+      "sha256": "dd5ecdb4df49db2d3c31432fbdd033ee450bbedd1d896a5a31255599743739d0",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "CompareBar.tsx",
+      "path": "03_reference_app/src/components/CompareBar.tsx",
+      "bytes": 1126,
+      "sha256": "1191568a520deee0645a5b126d3fe48e31578a6464bca549e9c3421eff885dfc",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "Footer.tsx",
+      "path": "03_reference_app/src/components/Footer.tsx",
+      "bytes": 1424,
+      "sha256": "091f60b6eb9410293cd5083af46594b297d19be64ed7fd5e923cafddca571d23",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "Header.tsx",
+      "path": "03_reference_app/src/components/Header.tsx",
+      "bytes": 3477,
+      "sha256": "3a7b34bab6091914c2fe6563e058b4644c551d6092253b820f5e33a4ce9bad96",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "HeroArt.tsx",
+      "path": "03_reference_app/src/components/HeroArt.tsx",
+      "bytes": 1473,
+      "sha256": "d5cca49db796ad8c506eff15f1e54a0fbf1fb78bc1f8bad9aba12c530dc8ab82",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "Icons.tsx",
+      "path": "03_reference_app/src/components/Icons.tsx",
+      "bytes": 2392,
+      "sha256": "67dac019048a9beb4f5017bd2d4882fe53fd1475ed30ae40846d4e9296318ca0",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "Layout.tsx",
+      "path": "03_reference_app/src/components/Layout.tsx",
+      "bytes": 630,
+      "sha256": "19df2865d65cf67908eca71eb10d8b468be6492ce5506325d0614819d2191e02",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "Logo.tsx",
+      "path": "03_reference_app/src/components/Logo.tsx",
+      "bytes": 708,
+      "sha256": "32de419c82cb5801ecf362cff5510d80d2de22d4aab3eb3ee6a25be336f1cfe8",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "PageHeader.tsx",
+      "path": "03_reference_app/src/components/PageHeader.tsx",
+      "bytes": 383,
+      "sha256": "7d8f10fb43bb6344d5e0a7f947fcc4b5e37f48c602e4fea24f06cac280729739",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "ProductCard.tsx",
+      "path": "03_reference_app/src/components/ProductCard.tsx",
+      "bytes": 2487,
+      "sha256": "0201ded4f127300aeaabd9af455197ecfc7ee04be2379aa647fa484583cf6702",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "SectionIntro.tsx",
+      "path": "03_reference_app/src/components/SectionIntro.tsx",
+      "bytes": 382,
+      "sha256": "3853892ed0ab06acc910a7c89e749c01e6af552e320b1a632b271e6ab2f7fd00",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "Toast.tsx",
+      "path": "03_reference_app/src/components/Toast.tsx",
+      "bytes": 664,
+      "sha256": "70e6f36e327a8f4ddf90a60b9e6d6146cbaf07a289daec2f870f601433150136",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "compare.ts",
+      "path": "03_reference_app/src/lib/compare.ts",
+      "bytes": 1296,
+      "sha256": "72b072ae1510445e46be1e86f39780e561dc91340b7aa1e3d4bc845624270d29",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "data.ts",
+      "path": "03_reference_app/src/lib/data.ts",
+      "bytes": 963,
+      "sha256": "6589886a3ea9679fe8345892058f32d6f219b2f0049f773fe59a879db28779d8",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "filter.ts",
+      "path": "03_reference_app/src/lib/filter.ts",
+      "bytes": 2144,
+      "sha256": "658630ea3bf8c3be5a0e90e171963c0389030f65276a50f20652a5f9347d55e5",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "format.ts",
+      "path": "03_reference_app/src/lib/format.ts",
+      "bytes": 2902,
+      "sha256": "08adebb86c98b9dac23e05577b2529483192bc3fa4063d219b6264eff5a2f73c",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "inquiry.ts",
+      "path": "03_reference_app/src/lib/inquiry.ts",
+      "bytes": 5236,
+      "sha256": "638ad161f834c8d9575d82783c602d56b9294e2232e7e7f00596dc5a028a5fbd",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "selection.ts",
+      "path": "03_reference_app/src/lib/selection.ts",
+      "bytes": 4242,
+      "sha256": "1d7015c3620f5d85a0995e447346fca3e9b1d8d304cc9079e5b955e73b1a440c",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "storage.ts",
+      "path": "03_reference_app/src/lib/storage.ts",
+      "bytes": 444,
+      "sha256": "e7b332be1da328aa40cd57304f58e3c7fe25206c3eb6c45974d576f919031f5a",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "types.ts",
+      "path": "03_reference_app/src/lib/types.ts",
+      "bytes": 4507,
+      "sha256": "e771ccd399381bc4a19ca1d73cc83bfe3eacc0b6325db2732f4754fcbae38ec1",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "main.tsx",
+      "path": "03_reference_app/src/main.tsx",
+      "bytes": 557,
+      "sha256": "cb29fcdfaf8839439839416a95e78637ec1fbc064da042501b69b5623532feac",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "AboutPage.tsx",
+      "path": "03_reference_app/src/pages/AboutPage.tsx",
+      "bytes": 2249,
+      "sha256": "a23d0092c5ba1c26f8d67512e3d23b1a7a215ae8aafb5694715a1f8bf6c73f2a",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "ComparePage.tsx",
+      "path": "03_reference_app/src/pages/ComparePage.tsx",
+      "bytes": 3513,
+      "sha256": "62669b4b640f3a0492e4655bab1d637d0284d73443b6d93f8e3b71c7235a5cc6",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "HomePage.tsx",
+      "path": "03_reference_app/src/pages/HomePage.tsx",
+      "bytes": 7387,
+      "sha256": "73100ad40129f2498fe5f7e723194b44ef6e61d0a0bdb753133ea53b636c4b9f",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "IndustriesPage.tsx",
+      "path": "03_reference_app/src/pages/IndustriesPage.tsx",
+      "bytes": 2612,
+      "sha256": "2fb86aa51f1653a4440bf076f345cebe9f8421471334389b8cb0b95ad3f89864",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "InquiryPage.tsx",
+      "path": "03_reference_app/src/pages/InquiryPage.tsx",
+      "bytes": 12240,
+      "sha256": "43136e938b4f4b20c4816bbe7dcf89fae190f4cd4f2ebc2d2c82eb5dd1c6a02d",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "NotFoundPage.tsx",
+      "path": "03_reference_app/src/pages/NotFoundPage.tsx",
+      "bytes": 554,
+      "sha256": "d14190e075c335ac10d179e473cfe3bb8272bfbe75c6df87be3655bfd508a08e",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "ProductDetailPage.tsx",
+      "path": "03_reference_app/src/pages/ProductDetailPage.tsx",
+      "bytes": 6736,
+      "sha256": "c136e62ca9f7da6ff513ef521de71ace766e53b1def283b60c25398e3aeec8a7",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "ProductsPage.tsx",
+      "path": "03_reference_app/src/pages/ProductsPage.tsx",
+      "bytes": 6911,
+      "sha256": "337c59f624fb301e7850ed8d7d74bbd9fbc08da2db73f5ccad13e519d8432cc7",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "SelectorPage.tsx",
+      "path": "03_reference_app/src/pages/SelectorPage.tsx",
+      "bytes": 8589,
+      "sha256": "c5af59d4366e3bb7127ebb3e64cde6355d72f93cf8fd2daa335209f20fdbdbb0",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "StoreContext.tsx",
+      "path": "03_reference_app/src/state/StoreContext.tsx",
+      "bytes": 4818,
+      "sha256": "b904e42104883ff28e3358c0b86d6695c12e7319b4ef5c15870daaf9da113aac",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "global.css",
+      "path": "03_reference_app/src/styles/global.css",
+      "bytes": 40451,
+      "sha256": "007a84dad680eb6019034f4e8e429c54d72c0b08eddf2ee9d86113449f9c26fe",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "tokens.css",
+      "path": "03_reference_app/src/styles/tokens.css",
+      "bytes": 2122,
+      "sha256": "9a37534aee6610eedc4eaee62f34d1d438cb8ec408a8c9530f7c993b065d4394",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "vite-env.d.ts",
+      "path": "03_reference_app/src/vite-env.d.ts",
+      "bytes": 38,
+      "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "site.spec.ts",
+      "path": "03_reference_app/tests/e2e/site.spec.ts",
+      "bytes": 4501,
+      "sha256": "79e1dcb88d06baaca5f6442ff101f537151be6e6c41367763e405ad7b21d7a87",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "catalog.test.ts",
+      "path": "03_reference_app/tests/unit/catalog.test.ts",
+      "bytes": 4159,
+      "sha256": "a98bdbb3a801a014448919a9c0cf541f977aa8cc6f53030d5956cef7b0f67e16",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "compare.test.ts",
+      "path": "03_reference_app/tests/unit/compare.test.ts",
+      "bytes": 2424,
+      "sha256": "922796edf6ac2310efddf277358a526200f9ee38834671637332cfedfb2756fc",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "filter.test.ts",
+      "path": "03_reference_app/tests/unit/filter.test.ts",
+      "bytes": 3221,
+      "sha256": "1a6ced2cb774f1f4bb174f7ca0d9acfaad9c7d58adbc2141bba82ce8f25c39a5",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "inquiry.test.ts",
+      "path": "03_reference_app/tests/unit/inquiry.test.ts",
+      "bytes": 7494,
+      "sha256": "4fa1b5b0b57e8a757034c9224e7cac70447318ae454edf0d9f8efd1b8fac9fdc",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "selection.test.ts",
+      "path": "03_reference_app/tests/unit/selection.test.ts",
+      "bytes": 4272,
+      "sha256": "07dff45cbab8d6e6ccbd5a9046cb6b8026fd0618b71712049534985e023970a0",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "tokens.test.ts",
+      "path": "03_reference_app/tests/unit/tokens.test.ts",
+      "bytes": 6973,
+      "sha256": "6b72df76087a21d743586aacc67105b3842fa26bdeac884f608cf4bdedb201f3",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "tsconfig.json",
+      "path": "03_reference_app/tsconfig.json",
+      "bytes": 656,
+      "sha256": "e8cc93a76dacef085577416abd3cd067cdf24fc64acc814842fecd95c43cb36b",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "vite.config.ts",
+      "path": "03_reference_app/vite.config.ts",
+      "bytes": 359,
+      "sha256": "e2b6a94356356fc93ca70180b5eb84de2e9e2209b5eec01073516bf64a1c77a9",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "vitest.config.ts",
+      "path": "03_reference_app/vitest.config.ts",
+      "bytes": 215,
+      "sha256": "1a8bb97599c7291d8f9cf52067e25c7b97f1b20abf472d80b040526b8c7e546b",
+      "role": "参考成品代码/测试/配置/README",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（参考成品代码/测试/配置/README）"
+    },
+    {
+      "name": "expected_metrics.json",
+      "path": "04_rubric/expected_metrics.json",
+      "bytes": 15483,
+      "sha256": "dd028d6cacb09c112f08439a3754a6bf2ce9acb8606b59590f251ad31388b0ea",
+      "role": "验收 rubric、评分表、oracle 与期望指标",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT（代码）/ 项目合成素材授权 1.0（文档与数据）",
+      "source": "本仓库自产（验收 rubric、评分表、oracle 与期望指标）"
+    },
+    {
+      "name": "negative-checks.md",
+      "path": "04_rubric/negative-checks.md",
+      "bytes": 2867,
+      "sha256": "48a82545f58d9e5baba333446c19bbd5ba03619826e6627d6c52465420626c5a",
+      "role": "验收 rubric、评分表、oracle 与期望指标",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT（代码）/ 项目合成素材授权 1.0（文档与数据）",
+      "source": "本仓库自产（验收 rubric、评分表、oracle 与期望指标）"
+    },
+    {
+      "name": "oracle.py",
+      "path": "04_rubric/oracle.py",
+      "bytes": 22196,
+      "sha256": "ba55d168cae27125d7d33c5aa574ad2d5a2820b85633657898f4255893be9174",
+      "role": "验收 rubric、评分表、oracle 与期望指标",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT（代码）/ 项目合成素材授权 1.0（文档与数据）",
+      "source": "本仓库自产（验收 rubric、评分表、oracle 与期望指标）"
+    },
+    {
+      "name": "rubric.yaml",
+      "path": "04_rubric/rubric.yaml",
+      "bytes": 24275,
+      "sha256": "f272a6a5959de611b2a49ee6484bb50b8a46a67cea1b6500509cf32432c23a0d",
+      "role": "验收 rubric、评分表、oracle 与期望指标",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT（代码）/ 项目合成素材授权 1.0（文档与数据）",
+      "source": "本仓库自产（验收 rubric、评分表、oracle 与期望指标）"
+    },
+    {
+      "name": "score_sheet-sample.csv",
+      "path": "04_rubric/score_sheet-sample.csv",
+      "bytes": 3905,
+      "sha256": "5f9e74a92e3e5970846dafa5c4b2ba1f727c730c200668fa733331c6c91ea737",
+      "role": "验收 rubric、评分表、oracle 与期望指标",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT（代码）/ 项目合成素材授权 1.0（文档与数据）",
+      "source": "本仓库自产（验收 rubric、评分表、oracle 与期望指标）"
+    },
+    {
+      "name": "score_sheet.csv",
+      "path": "04_rubric/score_sheet.csv",
+      "bytes": 3185,
+      "sha256": "5fbb6559d7b795c10b033b712b397be2c66e42812bc97de1cee2ee71c0aa9703",
+      "role": "验收 rubric、评分表、oracle 与期望指标",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT（代码）/ 项目合成素材授权 1.0（文档与数据）",
+      "source": "本仓库自产（验收 rubric、评分表、oracle 与期望指标）"
+    },
+    {
+      "name": "scoring-example.md",
+      "path": "04_rubric/scoring-example.md",
+      "bytes": 5204,
+      "sha256": "6bcedd6982260052f28c8b372727c66400b18101a049b4c5c4577565d2852d5c",
+      "role": "验收 rubric、评分表、oracle 与期望指标",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT（代码）/ 项目合成素材授权 1.0（文档与数据）",
+      "source": "本仓库自产（验收 rubric、评分表、oracle 与期望指标）"
+    },
+    {
+      "name": "LICENSE-OWNER.md",
+      "path": "05_sources/LICENSE-OWNER.md",
+      "bytes": 2116,
+      "sha256": "b87e560d5ba3c7d651f7d4a9d5933e91be71a1ca512eec44c575b0702b18a6a9",
+      "role": "来源、许可与依赖清单文档",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（来源、许可与依赖清单文档）"
+    },
+    {
+      "name": "THIRD-PARTY.md",
+      "path": "05_sources/THIRD-PARTY.md",
+      "bytes": 9675,
+      "sha256": "47fa4545e4ff7f10a5ad2101a059a0c6763ca153e201a25e83112c49fb563a04",
+      "role": "来源、许可与依赖清单文档",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（来源、许可与依赖清单文档）"
+    },
+    {
+      "name": "LICENSE",
+      "path": "LICENSE",
+      "bytes": 1097,
+      "sha256": "5cbf2904f5043d64c3c568eae0e2928cbd64185b04beb6dbe6b8a2de81481d87",
+      "role": "MIT 许可证正文",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（MIT 许可证正文）"
+    },
+    {
+      "name": "LICENSE-OWNER.md",
+      "path": "LICENSE-OWNER.md",
+      "bytes": 2116,
+      "sha256": "b87e560d5ba3c7d651f7d4a9d5933e91be71a1ca512eec44c575b0702b18a6a9",
+      "role": "合成素材授权正文",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（合成素材授权正文）"
+    },
+    {
+      "name": "README.md",
+      "path": "README.md",
+      "bytes": 12288,
+      "sha256": "45b051dc7ae36d0a1568e6e87e83950febd465eb7d22109b1a104125cf7dec9b",
+      "role": "仓库总说明",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT / 项目合成素材授权 1.0",
+      "source": "本仓库自产（仓库总说明）"
+    },
+    {
+      "name": "build_provenance.py",
+      "path": "tools/build_provenance.py",
+      "bytes": 6975,
+      "sha256": "afa00910955f102716a256c55fa212d3f9c5bd59107a8e4a909e793ab4cb8320",
+      "role": "复现工具（清单/来源/包检查/设计稿生成）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（复现工具（清单/来源/包检查/设计稿生成））"
+    },
+    {
+      "name": "build_third_party.py",
+      "path": "tools/build_third_party.py",
+      "bytes": 3135,
+      "sha256": "e00a1c79d496640f2c1293efb02b3866887bea28ab17ac16183062e129757956",
+      "role": "复现工具（清单/来源/包检查/设计稿生成）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（复现工具（清单/来源/包检查/设计稿生成））"
+    },
+    {
+      "name": "check_package.py",
+      "path": "tools/check_package.py",
+      "bytes": 17443,
+      "sha256": "27d460fd73901bd19d89574981c7e8985ae95eb44199bc858244b48b38ba966a",
+      "role": "复现工具（清单/来源/包检查/设计稿生成）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（复现工具（清单/来源/包检查/设计稿生成））"
+    },
+    {
+      "name": "make_brand.py",
+      "path": "tools/make_brand.py",
+      "bytes": 5779,
+      "sha256": "48749fdadb6dcecbcb4533aede41f00cbbb8ec066a421e747a7010e1a77c3335",
+      "role": "复现工具（清单/来源/包检查/设计稿生成）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（复现工具（清单/来源/包检查/设计稿生成））"
+    },
+    {
+      "name": "make_manifest.py",
+      "path": "tools/make_manifest.py",
+      "bytes": 5119,
+      "sha256": "e935c46d6b45c64ee2794419301b1100e494ec5656cf402066070530ab897faa",
+      "role": "复现工具（清单/来源/包检查/设计稿生成）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（复现工具（清单/来源/包检查/设计稿生成））"
+    },
+    {
+      "name": "make_mockups.py",
+      "path": "tools/make_mockups.py",
+      "bytes": 27814,
+      "sha256": "5912882602660b95911e1fac6785db7baf9dd9eb1e6576cd396e18e6b111059b",
+      "role": "复现工具（清单/来源/包检查/设计稿生成）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（复现工具（清单/来源/包检查/设计稿生成））"
+    },
+    {
+      "name": "render_mockups.mjs",
+      "path": "tools/render_mockups.mjs",
+      "bytes": 1560,
+      "sha256": "6b628aa6c418ac4d14f3f93412a6853de79953c82bb221bf3f67d80607a34ee2",
+      "role": "复现工具（清单/来源/包检查/设计稿生成）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（复现工具（清单/来源/包检查/设计稿生成））"
+    },
+    {
+      "name": "run-cold-start.ps1",
+      "path": "tools/run-cold-start.ps1",
+      "bytes": 5227,
+      "sha256": "cf3fd5515f491ea955861af45a94293797e3b8efa399403aafaabd92559295f3",
+      "role": "复现工具（清单/来源/包检查/设计稿生成）",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "MIT",
+      "source": "本仓库自产（复现工具（清单/来源/包检查/设计稿生成））"
+    },
+    {
+      "name": "desktop-about.png",
+      "path": "verification/shots/desktop-about.png",
+      "bytes": 111751,
+      "sha256": "7ff3bfc67afd382f97cc40336bc0cba6c57e5c82d33c994fbfa799cc4f475fba",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "desktop-compare-3.png",
+      "path": "verification/shots/desktop-compare-3.png",
+      "bytes": 70801,
+      "sha256": "ca0eb6a8026042e10ea1a8c7a84811a565662cd4c98f1212ac46ea451e836a3f",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "desktop-home-full.png",
+      "path": "verification/shots/desktop-home-full.png",
+      "bytes": 478875,
+      "sha256": "0a4cd3902ca3b12654dc3e3b5dfbf0d1f33c7cdd14a00652e5ab2b95466210ff",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "desktop-home.png",
+      "path": "verification/shots/desktop-home.png",
+      "bytes": 119128,
+      "sha256": "d0d28050763aec2c2f64c05b2266f14bb39ed6953a505b57ee4270f8a0113733",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "desktop-industries.png",
+      "path": "verification/shots/desktop-industries.png",
+      "bytes": 108461,
+      "sha256": "d976e152242f9809e1b2d3cfc4cc98b6a28b1ebc0f9b96d39d1258fb920a80fc",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "desktop-inquiry-list.png",
+      "path": "verification/shots/desktop-inquiry-list.png",
+      "bytes": 79143,
+      "sha256": "e4bc2cecd02bd4938d30982bf02f7e93c08b6fd9aa582bb8a7c6b7c65025bf90",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "desktop-inquiry-success.png",
+      "path": "verification/shots/desktop-inquiry-success.png",
+      "bytes": 95548,
+      "sha256": "9b895d21d1e1fe4b7819960b6daf4c9a2fe36f9576c1629a5edbd50c3edbe9d0",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "desktop-inquiry-validation.png",
+      "path": "verification/shots/desktop-inquiry-validation.png",
+      "bytes": 81510,
+      "sha256": "5895a7a0bdb9e9f89f6e7e29f695c7fe8a521fc9d5fd7caf627070717c2dfe2e",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "desktop-product-detail.png",
+      "path": "verification/shots/desktop-product-detail.png",
+      "bytes": 96255,
+      "sha256": "b6e4d36170739e6530585fe4b5bf5f7bdcb96647a1fda8d70e7dde333b346493",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "desktop-products-default.png",
+      "path": "verification/shots/desktop-products-default.png",
+      "bytes": 108726,
+      "sha256": "bca8e0e375b233aec18839ab9eadb09ce2cce4a07b2d8220453d7d297b2a98d7",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "desktop-products-empty.png",
+      "path": "verification/shots/desktop-products-empty.png",
+      "bytes": 74914,
+      "sha256": "8feb691d8e4e841bb7c04e14ada212151a0275e999fd8d8d8297642f5f9b3b8b",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "desktop-products-filtered.png",
+      "path": "verification/shots/desktop-products-filtered.png",
+      "bytes": 110130,
+      "sha256": "439b7b4471ac7f79b0e6e0184c91d50359a31350e1e53d59e05119a88e7f2508",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "desktop-selector-default.png",
+      "path": "verification/shots/desktop-selector-default.png",
+      "bytes": 100109,
+      "sha256": "ddd4d362e901c48afcd64198e5de28db18c15cb3bf6c82105d1adaac3bfc012b",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "desktop-selector-empty.png",
+      "path": "verification/shots/desktop-selector-empty.png",
+      "bytes": 84280,
+      "sha256": "b53e0edd15780b0da26a6b59eb6277134d3805e903a05ab8b0e6d42f60f5f1eb",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "mobile-about.png",
+      "path": "verification/shots/mobile-about.png",
+      "bytes": 55576,
+      "sha256": "73348c1632caa0f00964198d4088d2d1ef70d68441ed9b17a06eecd9751a6a1f",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "mobile-compare-3.png",
+      "path": "verification/shots/mobile-compare-3.png",
+      "bytes": 47655,
+      "sha256": "e2e1ba953ebb9c4cc8b286a9a0c4ba9aced4b2fdf4a47c2e9b6515604fb85a70",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "mobile-footers-compare-bar.png",
+      "path": "verification/shots/mobile-footers-compare-bar.png",
+      "bytes": 32794,
+      "sha256": "bae13b9c7fa5d61b072d7bad03f075182955a7f5f17a800d3b4c4ff5a96bd0bb",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "mobile-home.png",
+      "path": "verification/shots/mobile-home.png",
+      "bytes": 58768,
+      "sha256": "eea2519f8f345eddfa4c23dd1be3cbb19804e40cb6a801f25227c1291d369273",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "mobile-inquiry.png",
+      "path": "verification/shots/mobile-inquiry.png",
+      "bytes": 45233,
+      "sha256": "c6c6a315b329c841afd9ce692c9b8b7b2091710ff3bd22f6cb7e3242113e07de",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "mobile-menu-open.png",
+      "path": "verification/shots/mobile-menu-open.png",
+      "bytes": 31647,
+      "sha256": "143add8e31dbb05d64e9b7f000a9ed7b930658569115ad76d3998db79761bd0d",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "mobile-products-filtered.png",
+      "path": "verification/shots/mobile-products-filtered.png",
+      "bytes": 41033,
+      "sha256": "9429ce9aa6c770a942994b2d7b29e6df5ea87ad1e1c22219e8b68e729cbb5cba",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "mobile-products.png",
+      "path": "verification/shots/mobile-products.png",
+      "bytes": 39335,
+      "sha256": "04297fd00ad6dc48dc488a8a008ac63d71f95f0b18ddde329f2bfdda06071d3d",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    },
+    {
+      "name": "mobile-selector.png",
+      "path": "verification/shots/mobile-selector.png",
+      "bytes": 34371,
+      "sha256": "1bc38b2ca6d1d7b13e71f3d1da81aa890441ec03e2be16c6940770d603f55cab",
+      "role": "验证日志、状态证据与截图",
+      "author": "霁川合成项目编写组（Jingchuan Synthetic Project Contributors）",
+      "license": "项目合成素材授权 1.0（含 AI 训练/评测/改写/再分发）",
+      "source": "本仓库自产（验证日志、状态证据与截图）"
+    }
+  ]
+}

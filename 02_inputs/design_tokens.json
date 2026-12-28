@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "name": "霁川品牌设计令牌",
+    "version": "1.0.0",
+    "description": "官网全部字号、颜色、间距、圆角、阴影与焦点环均从本文件生成 CSS 自定义属性。",
+    "baseUnit": "px",
+    "synthetic": true
+  },
+  "color": {
+    "brand-900": "#0F3B3A",
+    "brand-700": "#14615C",
+    "brand-600": "#17736D",
+    "brand-500": "#1F8A80",
+    "brand-100": "#D7EFEA",
+    "brand-050": "#EEF7F5",
+    "ink-900": "#10201F",
+    "ink-700": "#2C3E3C",
+    "ink-500": "#4E6260",
+    "ink-400": "#5F7471",
+    "paper": "#FFFFFF",
+    "canvas": "#F5F8F7",
+    "line": "#D5E0DD",
+    "line-strong": "#9FB2AE",
+    "accent-700": "#9A4A0B",
+    "accent-500": "#C66A1E",
+    "accent-100": "#FBEBD8",
+    "danger-700": "#A32222",
+    "danger-050": "#FBEAEA",
+    "success-700": "#1C6B3F",
+    "success-050": "#E6F4EC",
+    "focus": "#14615C"
+  },
+  "fontSize": {
+    "xs": "12px",
+    "sm": "14px",
+    "md": "16px",
+    "lg": "18px",
+    "xl": "22px",
+    "2xl": "28px",
+    "3xl": "36px",
+    "4xl": "48px",
+    "5xl": "60px"
+  },
+  "fontWeight": {
+    "regular": "400",
+    "medium": "500",
+    "semibold": "600",
+    "bold": "700"
+  },
+  "lineHeight": {
+    "tight": "1.2",
+    "snug": "1.35",
+    "normal": "1.6",
+    "relaxed": "1.75"
+  },
+  "space": {
+    "0": "0px",
+    "1": "4px",
+    "2": "8px",
+    "3": "12px",
+    "4": "16px",
+    "5": "20px",
+    "6": "24px",
+    "8": "32px",
+    "10": "40px",
+    "12": "48px",
+    "16": "64px",
+    "20": "80px",
+    "24": "96px"
+  },
+  "radius": {
+    "sm": "4px",
+    "md": "8px",
+    "lg": "14px",
+    "xl": "20px",
+    "pill": "999px"
+  },
+  "shadow": {
+    "sm": "0 1px 2px rgba(16, 32, 31, 0.08)",
+    "card": "0 6px 24px rgba(16, 32, 31, 0.08)",
+    "lift": "0 14px 40px rgba(16, 32, 31, 0.14)"
+  },
+  "fontFamily": {
+    "sans": "\"Segoe UI\", \"Microsoft YaHei\", \"PingFang SC\", \"Noto Sans CJK SC\", system-ui, sans-serif",
+    "mono": "Consolas, \"Courier New\", monospace"
+  },
+  "focusRing": {
+    "width": "3px",
+    "offset": "2px",
+    "color": "#14615C"
+  },
+  "layout": {
+    "maxWidth": "1200px",
+    "gutter": "24px",
+    "gutterMobile": "16px",
+    "headerHeight": "72px",
+    "cardMinWidth": "280px"
+  },
+  "breakpoint": {
+    "mobile": "390px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "contrastPairs": {
+    "body": [
+      [
+        "ink-900",
+        "paper"
+      ],
+      [
+        "ink-700",
+        "paper"
+      ],
+      [
+        "ink-500",
+        "paper"
+      ],
+      [
+        "ink-700",
+        "canvas"
+      ],
+      [
+        "ink-500",
+        "canvas"
+      ],
+      [
+        "brand-700",
+        "paper"
+      ],
+      [
+        "brand-700",
+        "brand-050"
+      ],
+      [
+        "brand-700",
+        "canvas"
+      ],
+      [
+        "accent-700",
+        "paper"
+      ],
+      [
+        "brand-900",
+        "paper"
+      ],
+      [
+        "ink-900",
+        "brand-050"
+      ]
+    ],
+    "ui": [
+      [
+        "paper",
+        "brand-700"
+      ],
+      [
+        "paper",
+        "brand-900"
+      ],
+      [
+        "paper",
+        "brand-600"
+      ],
+      [
+        "accent-700",
+        "accent-100"
+      ],
+      [
+        "danger-700",
+        "danger-050"
+      ],
+      [
+        "danger-700",
+        "paper"
+      ],
+      [
+        "success-700",
+        "success-050"
+      ],
+      [
+        "success-700",
+        "paper"
+      ],
+      [
+        "paper",
+        "accent-700"
+      ],
+      [
+        "paper",
+        "danger-700"
+      ]
+    ]
+  },
+  "borderWidth": {
+    "hairline": "1px",
+    "thick": "2px"
+  }
+}

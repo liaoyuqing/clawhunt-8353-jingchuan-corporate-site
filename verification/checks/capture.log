@@ -1,0 +1,32 @@
+# 截图采集日志（机器生成，勿手改）
+generatedAt: 2026-12-28T10:03:47.620Z
+tool: 03_reference_app/scripts/capture.mjs (playwright-core)
+viewports: 1440x900, 390x844
+
+SHOT desktop-home.png | viewport=1440x900 | route=/ | fullPage=false | scrollWidth=1440 innerWidth=1440 | docHeight=4411 | bytes=119128
+SHOT desktop-home-full.png | viewport=1440x900 | route=/ | fullPage=true | scrollWidth=1440 innerWidth=1440 | docHeight=4411 | bytes=478875
+SHOT desktop-products-default.png | viewport=1440x900 | route=/products | fullPage=false | scrollWidth=1440 innerWidth=1440 | docHeight=4063 | bytes=108726
+SHOT desktop-products-filtered.png | viewport=1440x900 | route=/products | fullPage=false | scrollWidth=1440 innerWidth=1440 | docHeight=1895 | bytes=110130
+SHOT desktop-products-empty.png | viewport=1440x900 | route=/products | fullPage=false | scrollWidth=1440 innerWidth=1440 | docHeight=1642 | bytes=74914
+SHOT desktop-product-detail.png | viewport=1440x900 | route=/products/JCR-090 | fullPage=false | scrollWidth=1440 innerWidth=1440 | docHeight=1869 | bytes=96255
+SHOT desktop-selector-default.png | viewport=1440x900 | route=/selector | fullPage=false | scrollWidth=1440 innerWidth=1440 | docHeight=1861 | bytes=100109
+SHOT desktop-selector-empty.png | viewport=1440x900 | route=/selector | fullPage=false | scrollWidth=1440 innerWidth=1440 | docHeight=1561 | bytes=84280
+SHOT desktop-compare-3.png | viewport=1440x900 | route=/products | fullPage=false | scrollWidth=1440 innerWidth=1440 | docHeight=1699 | bytes=70801
+SHOT desktop-inquiry-list.png | viewport=1440x900 | route=/products | fullPage=false | scrollWidth=1440 innerWidth=1440 | docHeight=1681 | bytes=79143
+SHOT desktop-inquiry-validation.png | viewport=1440x900 | route=(current) | fullPage=false | scrollWidth=1440 innerWidth=1440 | docHeight=1772 | bytes=81510
+SHOT desktop-inquiry-success.png | viewport=1440x900 | route=(current) | fullPage=false | scrollWidth=1440 innerWidth=1440 | docHeight=2239 | bytes=95548
+SHOT desktop-industries.png | viewport=1440x900 | route=/industries | fullPage=false | scrollWidth=1440 innerWidth=1440 | docHeight=2697 | bytes=108461
+SHOT desktop-about.png | viewport=1440x900 | route=/about | fullPage=false | scrollWidth=1440 innerWidth=1440 | docHeight=1633 | bytes=111751
+SHOT mobile-home.png | viewport=390x844 | route=/ | fullPage=false | scrollWidth=390 innerWidth=390 | docHeight=7906 | bytes=58768
+SHOT mobile-products.png | viewport=390x844 | route=/products | fullPage=false | scrollWidth=390 innerWidth=390 | docHeight=8675 | bytes=39335
+SHOT mobile-products-filtered.png | viewport=390x844 | route=/products | fullPage=false | scrollWidth=390 innerWidth=390 | docHeight=3618 | bytes=41033
+SHOT mobile-menu-open.png | viewport=390x844 | route=/products | fullPage=false | scrollWidth=390 innerWidth=390 | docHeight=9032 | bytes=31647
+SHOT mobile-selector.png | viewport=390x844 | route=/selector | fullPage=false | scrollWidth=390 innerWidth=390 | docHeight=3337 | bytes=34371
+SHOT mobile-about.png | viewport=390x844 | route=/about | fullPage=false | scrollWidth=390 innerWidth=390 | docHeight=2906 | bytes=55576
+SHOT mobile-compare-3.png | viewport=390x844 | route=/compare | fullPage=false | scrollWidth=390 innerWidth=390 | docHeight=2172 | bytes=47655
+SHOT mobile-inquiry.png | viewport=390x844 | route=/inquiry | fullPage=false | scrollWidth=390 innerWidth=390 | docHeight=2807 | bytes=45233
+SHOT mobile-footers-compare-bar.png | viewport=390x844 | route=/products | fullPage=false | scrollWidth=390 innerWidth=390 | docHeight=8675 | bytes=32794
+
+shots_total: 23 | console_errors: 0
+
+files: desktop-about.png, desktop-compare-3.png, desktop-home-full.png, desktop-home.png, desktop-industries.png, desktop-inquiry-list.png, desktop-inquiry-success.png, desktop-inquiry-validation.png, desktop-product-detail.png, desktop-products-default.png, desktop-products-empty.png, desktop-products-filtered.png, desktop-selector-default.png, desktop-selector-empty.png, mobile-about.png, mobile-compare-3.png, mobile-footers-compare-bar.png, mobile-home.png, mobile-inquiry.png, mobile-menu-open.png, mobile-products-filtered.png, mobile-products.png, mobile-selector.png

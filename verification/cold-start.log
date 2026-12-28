@@ -1,0 +1,19 @@
+# 冷启动验证日志（干净 clone + 全新 npm 缓存）
+generatedAt: 2026-12-28T22:42:46Z
+source: E:\AI接单\Clawhunt-2\delivery\work\8353\cold-local
+node: v22.22.2 | npm: 11.12.1 | Python 3.11.9
+npmCache: 独立临时缓存 .npm-cache-fresh（不使用全局缓存）
+preview: 本地端口 4173，HTTP 200 校验后立即关闭；日志不记录访问地址字面量
+
+STEP npm ci (fresh cache) | EXIT=0 | ok | KEY=added 104 packages in 4s
+STEP npm test | EXIT=0 | ok | KEY=Tests  61 passed (61)
+STEP npm run build | EXIT=0 | ok | KEY=✓ built in 936ms
+STEP npm run e2e | EXIT=0 | ok | KEY=E2E_OK
+STEP npm run audit | EXIT=0 | ok | KEY=AUDIT_OK
+STEP oracle.py | EXIT=0 | ok | KEY=ORACLE_OK checks=28 failed=0
+STEP preview-probe | EXIT=0 | ok | KEY=HTTP 200, title marker found
+STEP check_package.py | EXIT=0 | ok | KEY=PACKAGE_OK required-files 6 rubric 24 (8/8/8) ui-states PASS lines=72 shots=23 provenance entries=130 oracle+generator crosscheck ok hygiene scanned=96 hits=0 manifest_entries=132
+
+steps=8 failed=0
+
+COLD_START_OK

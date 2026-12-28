@@ -1,0 +1,32 @@
+node.exe : npm warn Unknown env config "minimum-release-age". This will stop working in the next major version of npm. 
+See `npm help npmrc` for supported config options.
+所在位置 行:1 字符: 1
++ & "E:\nodejs/node.exe" "E:\nodejs/node_modules/npm/bin/npm-cli.js" te ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm warn Unknow...config options.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+> jingchuan-corporate-site@1.0.0 pretest
+> node scripts/sync-inputs.mjs
+
+SYNC_INPUTS_OK vars=71 changed=no source=02_inputs/design_tokens.json
+
+> jingchuan-corporate-site@1.0.0 test
+> vitest run
+
+
+ RUN  v2.1.9 E:/AI接单/Clawhunt-2/delivery/work/8353/jingchuan-corporate-site/03_reference_app
+
+ ✓ tests/unit/tokens.test.ts (8 tests) 21ms
+ ✓ tests/unit/compare.test.ts (5 tests) 13ms
+ ✓ tests/unit/filter.test.ts (6 tests) 15ms
+ ✓ tests/unit/inquiry.test.ts (12 tests) 15ms
+ ✓ tests/unit/selection.test.ts (17 tests) 18ms
+ ✓ tests/unit/catalog.test.ts (13 tests) 25ms
+
+ Test Files  6 passed (6)
+      Tests  61 passed (61)
+   Start at  18:06:29
+   Duration  5.65s (transform 763ms, setup 0ms, collect 1.48s, tests 108ms, environment 2ms, prepare 1.43s)
+

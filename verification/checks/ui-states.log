@@ -1,0 +1,79 @@
+# 霁川官网 UI 状态证据日志（机器生成，勿手改）
+generatedAt: 2026-12-28T10:07:40.138Z
+runner: 03_reference_app/scripts/e2e.mjs (playwright-core, headless chromium)
+viewports: 1440x900, 390x844
+expected_source: 04_rubric/expected_metrics.json
+cases_total: 23 passed: 23 failed: 0
+
+AC=V1.1 | step=desktop / | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=1440 innerWidth=1440 headerBottom=73 mainTop=73 mainBottom=3945 footerTop=3993 compareBar=visible | result=PASS
+AC=V1.1 | step=desktop /products | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=1440 innerWidth=1440 headerBottom=73 mainTop=73 mainBottom=3596 footerTop=3644 compareBar=visible | result=PASS
+AC=V1.1 | step=desktop /products/JCR-090 | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=1440 innerWidth=1440 headerBottom=73 mainTop=73 mainBottom=1402 footerTop=1450 compareBar=visible | result=PASS
+AC=V1.1 | step=desktop /selector | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=1440 innerWidth=1440 headerBottom=73 mainTop=73 mainBottom=1394 footerTop=1442 compareBar=visible | result=PASS
+AC=V1.1 | step=desktop /industries | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=1440 innerWidth=1440 headerBottom=73 mainTop=73 mainBottom=2230 footerTop=2278 compareBar=visible | result=PASS
+AC=V1.1 | step=desktop /compare | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=1440 innerWidth=1440 headerBottom=73 mainTop=73 mainBottom=1233 footerTop=1281 compareBar=none | result=PASS
+AC=V1.1 | step=desktop /inquiry | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=1440 innerWidth=1440 headerBottom=73 mainTop=73 mainBottom=1215 footerTop=1263 compareBar=visible | result=PASS
+AC=V1.1 | step=desktop /about | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=1440 innerWidth=1440 headerBottom=73 mainTop=73 mainBottom=1167 footerTop=1215 compareBar=visible | result=PASS
+AC=V1.1 | step=desktop /products/NO-SUCH | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=1440 innerWidth=1440 headerBottom=73 mainTop=73 mainBottom=613 footerTop=661 compareBar=visible | result=PASS
+AC=V1.1 | step=desktop compare-bar clear of footer at bottom | expected=footer note bottom <= compare bar top | actual=noteBottom=803.7 barTop=838.0 | result=PASS
+AC=V1.2 | step=mobile / | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=390 innerWidth=390 headerBottom=73 mainTop=73 mainBottom=6951 footerTop=6999 compareBar=visible | result=PASS
+AC=V1.2 | step=mobile /products | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=390 innerWidth=390 headerBottom=73 mainTop=73 mainBottom=7720 footerTop=7768 compareBar=visible | result=PASS
+AC=V1.2 | step=mobile /products/JCR-090 | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=390 innerWidth=390 headerBottom=73 mainTop=73 mainBottom=2321 footerTop=2369 compareBar=visible | result=PASS
+AC=V1.2 | step=mobile /selector | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=390 innerWidth=390 headerBottom=73 mainTop=73 mainBottom=2382 footerTop=2430 compareBar=visible | result=PASS
+AC=V1.2 | step=mobile /industries | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=390 innerWidth=390 headerBottom=73 mainTop=73 mainBottom=3603 footerTop=3651 compareBar=visible | result=PASS
+AC=V1.2 | step=mobile /compare | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=390 innerWidth=390 headerBottom=73 mainTop=73 mainBottom=1198 footerTop=1246 compareBar=none | result=PASS
+AC=V1.2 | step=mobile /inquiry | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=390 innerWidth=390 headerBottom=73 mainTop=73 mainBottom=1759 footerTop=1807 compareBar=visible | result=PASS
+AC=V1.2 | step=mobile /about | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=390 innerWidth=390 headerBottom=73 mainTop=73 mainBottom=1951 footerTop=1999 compareBar=visible | result=PASS
+AC=V1.2 | step=mobile /products/NO-SUCH | expected=scrollWidth<=innerWidth and header/main/footer no overlap | actual=scrollWidth=390 innerWidth=390 headerBottom=73 mainTop=73 mainBottom=579 footerTop=627 compareBar=visible | result=PASS
+AC=V1.2 | step=mobile compare-bar clear of footer at bottom | expected=footer note bottom <= compare bar top | actual=noteBottom=748.2 barTop=782.0 | result=PASS
+AC=V1.2 | step=open mobile menu on /products | expected=toggle visible; links inside viewport; menu pushes main not overlays | actual=links=7 first=首页 toggle=330..374 headerBottom=430 mainTop=430 | result=PASS
+AC=V1.2 | step=Escape closes mobile menu | expected=menu detached and focus returns to menu-toggle | actual=focus=menu-toggle | result=PASS
+AC=V2.1 | step=computed font sizes on /products | expected=body=16px h1=36px button=14px hint/chip=12px card-title=18px | actual={"body":"16px","h1":"36px","btn":"14px","hint":"12px","chip":"12px","cardTitle":"18px"} | result=PASS
+AC=V2.2 | step=computed colors/spacing on /products | expected=card padding=24px grid gap=20px chip/button colors=brand-700 & paper body=ink-900 | actual={"cardPaddingTop":"24px","gridGap":"20px","chipBg":"rgb(20, 97, 92)","chipColor":"rgb(255, 255, 255)","btnBg":"rgb(20, 97, 92)","btnColor":"rgb(255, 255, 255)","bodyColor":"rgb(16, 32, 31)"} | result=PASS
+AC=V4.1 | step=/products 20 Tab stops | expected=first=skip-link visible; every stop outlineStyle=solid outlineWidth=3px | actual=first=skip-link second=A.brand last=A.card-link all=3px solid | result=PASS
+AC=V4.1 | step=/selector 20 Tab stops | expected=first=skip-link visible; every stop outlineStyle=solid outlineWidth=3px | actual=first=skip-link second=A.brand last=A.btn btn-ghost btn-sm all=3px solid | result=PASS
+AC=V4.2 | step=/ heading levels | expected=exactly one h1, first heading h1, no skipped levels | actual=levels=1,2,3,3,3,3,3,2,3,3,3,2,3,3,3,3,3,2,3,3,3,2 | result=PASS
+AC=V4.2 | step=/products heading levels | expected=exactly one h1, first heading h1, no skipped levels | actual=levels=1,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3 | result=PASS
+AC=V4.2 | step=/products/JCR-090 heading levels | expected=exactly one h1, first heading h1, no skipped levels | actual=levels=1,2,2,2 | result=PASS
+AC=V4.2 | step=/selector heading levels | expected=exactly one h1, first heading h1, no skipped levels | actual=levels=1,2,2,3,3 | result=PASS
+AC=V4.2 | step=/industries heading levels | expected=exactly one h1, first heading h1, no skipped levels | actual=levels=1,2,3,2,3,2,3,2,3,2,3 | result=PASS
+AC=V4.2 | step=/compare heading levels | expected=exactly one h1, first heading h1, no skipped levels | actual=levels=1,2 | result=PASS
+AC=V4.2 | step=/inquiry heading levels | expected=exactly one h1, first heading h1, no skipped levels | actual=levels=1,2,3,2,2 | result=PASS
+AC=V4.2 | step=/about heading levels | expected=exactly one h1, first heading h1, no skipped levels | actual=levels=1,2,2,3,3,3,2,2 | result=PASS
+AC=V4.2 | step=/products/NO-SUCH heading levels | expected=exactly one h1, first heading h1, no skipped levels | actual=levels=1 | result=PASS
+AC=F1.1 | step=series JCR+JCP | expected=共 8 款机型 = JCR-050,JCR-070,JCR-090,JCR-110,JCP-042,JCP-060,JCP-090,JCP-120 | actual=共 8 款机型 = JCR-050,JCR-070,JCR-090,JCR-110,JCP-042,JCP-060,JCP-090,JCP-120 | result=PASS
+AC=F1.1 | step=unselect JCR (only JCP) | expected=共 4 款机型 = JCP-042,JCP-060,JCP-090,JCP-120 | actual=共 4 款机型 = JCP-042,JCP-060,JCP-090,JCP-120 | result=PASS
+AC=F1.2 | step=series JCR+JCP + keyword 输送 | expected=共 5 款机型 = JCR-050,JCR-070,JCR-090,JCR-110,JCP-090 | actual=共 5 款机型 = JCR-050,JCR-070,JCR-090,JCR-110,JCP-090 | result=PASS
+AC=F1.2 | step=clear keyword | expected=共 8 款机型 | actual=共 8 款机型 | result=PASS
+AC=F1.2 | step=reset filters | expected=共 18 款机型, chips unpressed | actual=共 18 款机型, chips unpressed | result=PASS
+AC=F2.1 | step=default conditions | expected=推荐 JCR-090,JCB-180 | actual=推荐 JCR-090,JCB-180 | result=PASS
+AC=F2.1 | step=environment=outdoor | expected=推荐 JCR-090 | actual=推荐 JCR-090 | result=PASS
+AC=F2.1 | step=environment=hightemp | expected=推荐 JCB-180 | actual=推荐 JCB-180 | result=PASS
+AC=F2.1 | step=environment=washdown | expected=推荐 JCR-090 | actual=推荐 JCR-090 | result=PASS
+AC=F2.1 | step=environment=corrosive | expected=空态提示可见 | actual=recommendation-empty 可见；推荐机型（0） | result=PASS
+AC=F2.1 | step=load=1200 standard indoor | expected=推荐 JCB-180 | actual=推荐 JCB-180 | result=PASS
+AC=F2.1 | step=load=300 heavy | expected=推荐 JCR-090,JCR-070,JCB-180 | actual=推荐 JCR-090,JCR-070,JCB-180 | result=PASS
+AC=F2.2 | step=reset after modifying default conditions | expected=800/60/standard/indoor/any/false/false + JCR-090,JCB-180 | actual=800/60/standard/indoor/any/unchecked/unchecked + JCR-090,JCB-180 | result=PASS
+AC=F2.2 | step=reset after scenario prefill warehouse-conveyor | expected=500/60/standard/indoor/foot + JCR-090,JCR-070,JCB-180 | actual=500/60/standard/indoor/foot + JCR-090,JCR-070,JCB-180 | result=PASS
+AC=F3.1 | step=add 3 then click 4th JCR-110 | expected=badge 3/3, JCR-110 rejected, bar excludes JCR-110 | actual=badge 3/3, aria-pressed=false on 4th, bar=JCR-050 斜齿轮减速机、JCR-070 斜齿轮减速机、JCR-090 斜齿轮减速机 | result=PASS
+AC=F3.1 | step=compare page columns | expected=JCR-050,JCR-070,JCR-090 | actual=JCR-050,JCR-070,JCR-090 | result=PASS
+AC=F3.1 | step=remove JCR-050 then add JCR-110 | expected=columns JCR-070,JCR-090,JCR-110 | actual=columns JCR-070,JCR-090,JCR-110 | result=PASS
+AC=F3.2 | step=4th model rejected feedback | expected=role=alert text=对照最多 3 款机型，请先移除一款后再添加; aria-pressed=false; compare excludes JCR-110 | actual=role=alert; text=对照最多 3 款机型，请先移除一款后再添加; aria-pressed=false; compare=JCR-050,JCR-070,JCR-090 | result=PASS
+AC=F4.1 | step=add 2, change qty=2, navigate and reload | expected=items=2, qty(JCR-090)=2, badge 询价 2 preserved | actual=items=2, qty=2, badge 询价 2 | result=PASS
+AC=F4.2 | step=add 3, remove 1, qty 120->99, 0->1, clear, reload | expected=2 items persist; qty clamped 99 then 1; empty persists after reload | actual=items=2 after remove; qty 120->99, 0->1; empty after clear+reload; badge 询价 0 | result=PASS
+AC=Q1.1 | step=/products + / | expected=共 18 款机型; 18 cards; home 18 款机型; oracle 18 | actual=共 18 款机型; 18 cards; home 18 款机型; oracle 18 | result=PASS
+AC=Q1.2 | step=/products series chips | expected=JCR=4,JCP=4,JCH=3,JCB=3,JCD=4 | actual=JCR=4 款,JCP=4 款,JCH=3 款,JCB=3 款,JCD=4 款 | result=PASS
+AC=Q2.1 | step=series=JCR,JCP keyword=输送 torque>=800 ip>=IP65 | expected=共 3 款机型 = JCR-090,JCR-110,JCP-090 | actual=共 3 款机型 = JCR-090,JCR-110,JCP-090 | result=PASS
+AC=Q2.2 | step=keyword=输送 only | expected=共 6 款机型 = JCR-050,JCR-070,JCR-090,JCR-110,JCP-090,JCB-220 | actual=共 6 款机型 = JCR-050,JCR-070,JCR-090,JCR-110,JCP-090,JCB-220 | result=PASS
+AC=Q2.2 | step=torque>=3000 only | expected=共 8 款机型 = JCP-120,JCB-180,JCB-220,JCB-260,JCD-225,JCD-280,JCD-340,JCD-400 | actual=共 8 款机型 = JCP-120,JCB-180,JCB-220,JCB-260,JCD-225,JCD-280,JCD-340,JCD-400 | result=PASS
+AC=Q2.2 | step=reset | expected=共 18 款机型 | actual=共 18 款机型 | result=PASS
+AC=Q3.1 | step=compare numeric rows for JCR-070,JCP-090,JCB-220 | expected=21/21 cells equal expected_metrics.compare.table display | actual=ratedTorqueNm=720 N·m/1250 N·m/6200 N·m; ratio=20.0:1/25.0:1/35.0:1; outputSpeedRpm=75.0 r/min/120.0 r/min/42.9 r/min; ratedPowerKw=1.50 kW/3.00 kW/11.00 kW; efficiencyPct=97.0%/96.0%/92.0%; weightKg=62 kg/62 kg/360 kg; dimensionsMm=520 × 320 × 330 mm/380 × 280 × 280 mm/880 × 640 × 580 mm | result=PASS
+AC=Q3.2 | step=compare tolerance/precision/environment rows for JCR-070,JCP-090,JCB-220 | expected=21/21 cells equal expected_metrics.compare.table display | actual=dimensionsToleranceMm=±3 mm/±2 mm/±5 mm; backlashArcmin=≤12 arcmin/≤6 arcmin/≤25 arcmin; ipRating=IP55/IP65/IP65; tempRange=-15 ~ 60 °C/-10 ~ 60 °C/-10 ~ 70 °C; mountings=底脚 / 法兰/法兰 / 底脚/底脚 / 法兰; noiseDb=64 dB/62 dB/72 dB; leadTimeWeeks=3 周/4 周/6 周 | result=PASS
+AC=Q4.1 | step=message=9 chars submit | expected=err-message contains 至少 10 个字; counter 已输入 9 / 500 字; no success panel | actual=error shown; counter 已输入 9 / 500 字; success=0 | result=PASS
+AC=Q4.1 | step=message=10 chars submit | expected=success panel visible; summary includes 1234567890 and JC-8位日期-4位随机流水 | actual=success visible; 【霁川精密传动 · 询价单 JC-20261228-8936】 生成时间：2026-12-28 18:07 公司：霁川测试机械 联系人：王工 联系方式：wang@example.com 询价机型： 1. JCR-090 霁川 R 系列斜齿轮减速机 × 1 询价说明：1234567890 说明：本询价单由官网在本地生成，尚未发送；请发送至 sales@jingchuan.example，应用工程师将在 1 个工作日内回复。 ...; undefined | result=PASS
+AC=Q4.1 | step=message=500 chars submit | expected=success panel visible with full 500-char message | actual=counter 已输入 500 / 500 字; success visible; message length in summary=500 | result=PASS
+AC=Q4.1 | step=message=501 chars submit | expected=err-message contains 最多 500 个字; counter 已输入 501 / 500 字; no success panel | actual=error shown; counter 已输入 501 / 500 字; success=0 | result=PASS
+AC=Q4.2 | step=submit empty form (1 item in list) | expected=4 field errors visible; no success; focus=inq-company | actual=errors=company,name,contact,message; success=0; focus=inq-company | result=PASS
+AC=Q4.2 | step=3 of 4 required filled (message missing) | expected=only err-message visible; no success; focus=inq-message | actual=err-message=请填写询价说明; err-company=absent; success=0; focus=inq-message | result=PASS
+AC=Q4.2 | step=invalid contact abc + valid other fields | expected=err-contact visible; no success; focus=inq-contact | actual=err-contact=联系方式需为有效邮箱或 7–20 位电话; success=0; focus=inq-contact | result=PASS
+AC=Q4.2 | step=empty inquiry list with valid fields | expected=err-items visible; no success; focus=inquiry-items-anchor | actual=err-items=请先添加至少 1 款机型到询价清单; success=0; focus=inquiry-items-anchor | result=PASS
+AC=AC2 | step=9 routes resource timing | expected=0 cross-origin resources; 0 console errors | actual=0 cross-origin resources across 9 routes | result=PASS

@@ -1,0 +1,8 @@
+# 负向校验（2 条）与正向对照 · 证据日志（机器生成）
+# source: python 04_rubric/oracle.py
+# rule: 第4款误入对照 => F3.1 必须 FAIL；询价必填缺一（只填 3/4）=> Q4.2 必须 FAIL
+# 期望负向输出为 FAIL；正向对照为 PASS
+
+NEGATIVE CHECK 1 第4款误入对照 -> FAIL (expected FAIL)
+NEGATIVE CHECK 2 询价必填缺一（缺询价说明） -> FAIL (expected FAIL) errors=message
+POSITIVE CONTROL compare3=PASS inquiryComplete=PASS
